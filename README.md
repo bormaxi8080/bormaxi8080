@@ -216,6 +216,4 @@ If you like the projects that I do, I will be grateful for donations.
 
 ETH: 0xE29685D6f0032Bccac08B0E745a1A69ef9803973
 
-Tinkoff: 5536 9138 6607 4988
-
 <hr>
