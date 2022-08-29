@@ -18,18 +18,6 @@ Write about hiring in IT, HR Tech, development, I participate in various profess
 
 <hr>
 
-### My profile notices:
-
-Unlike many people who are interested in OSINT and information security, I do not seek to be anonymous, and information about me is open to a reasonable extent. This is a principled position aimed at popularizing research activities and supporting democratic values ​​in the world.
-
-I worked in international IT recruitment. I oppose Russia’s war against Ukraine.
-
-I contributed to professional communities in technology and recruitment.
-
-This is a rather non-standard path in a career, but the circumstances have developed )
-
-<hr>
-
 ### My social links:
 
 GitHub: https://github.com/bormaxi8080
@@ -64,9 +52,15 @@ Facebook: https://www.facebook.com/bormaxi
 
 - UX, Figma, CSS, Styles - I can make it nice if needed
 
-<hr>
+### My profile notices:
 
-### My projects timeline:
+Unlike many people who are interested in OSINT and information security, I do not seek to be anonymous, and information about me is open to a reasonable extent. This is a principled position aimed at popularizing research activities and supporting democratic values ​​in the world.
+
+I worked in international IT recruitment. I oppose Russia’s war against Ukraine.
+
+I contributed to professional communities in technology and recruitment.
+
+This is a rather non-standard path in a career, but the circumstances have developed.
 
 <hr>
 
@@ -89,6 +83,98 @@ Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 <hr>
 
 ### My resume links:
+
+<hr>
+
+### My projects timeline:
+
+Continued...
+
+Aug 2022 - [Huginn](https://github.com/bormaxi8080/huginn) works (private)
+
+Aug 2022 - [OSINT Framework fork](https://github.com/bormaxi8080/OSINT-Framework), version 2.0
+
+Aug 2022 - Create a new [account on Twitter](https://twitter.com/HiddenDjoker)
+
+Jul 2022 - [Telepathy](https://github.com/bormaxi8080/Telepathy) project updates (Bellingcat fork)
+
+Jun 2022 - Start some OSINT collections and tools
+
+Jun 2022 - Create a new [account on LinkedIn](https://www.linkedin.com/in/maxim-marshak/)
+
+Jun 2022 - Start a [facebook-ban-phrases](https://github.com/bormaxi8080/facebook-ban-phrases) project, the list of phrases in different languages for which you can get banned on Facebook
+
+Feb 2020 - Create and use [batu-poll-checker](https://github.com/bormaxi8080/batu-poll-checker) Utility for monitoring the results of voting for orangutan Batu in the election of a New Year's mascot in Novosibirsk, Russia, february 2022. Details is [here](https://www.facebook.com/sergey.a.boyko/posts/2039961386176848)
+
+Jan 2022 - Create a [NMap packet domain list scanner](https://github.com/bormaxi8080/nmap-scanner) utility, emergency-shutdown experiments
+
+Dec 2021 - Pull my [ITHRMemes](https://github.com/bormaxi8080/ITHRMemes) humor collection on GitHub (since 2015)
+
+Dec 2021 - Start a some projects and collections, create forks on GitHub
+
+Dec 2021 - Start a [bormaxi-about-hiring](https://github.com/bormaxi8080/bormaxi-about-hiring) book project
+
+Dec 2021 - Close my hiring agency and checkout into NDA place as software developer
+
+Jun 2020 - Start a [Yebenya Rodiny](https://www.instagram.com/ebenya_rodiny/) (aka Fucking Motherland) project
+
+Sep 2020 - Hiring developers in Improve Group, the best all-time IT company in Novosibirsk, mobile application development. Hiring employees, hiring employees, hiring employees. First he worked under a contract, then in the state. The company closed in 2021
+
+Mar 2020 - Compelled Coming Out by private reasons
+
+2018-2019 - Moderate ZloyHR community, the largest hr comminity in russian facebook segment, I think it's a bad experience
+
+2018 - Start a [Nelin.in](https://www.instagram.com/nelen.in/) community project
+
+2015-2021 - Start A GoodJob Hiring Agency.
+
+I managed an IT recruitment agency specializing in international hiring.
+
+2015 - Start a [No Morale]() humorist private community
+
+2013 - A Pencil Tests habr's publication with 1M views
+
+<hr>
+
+### Projects and people I like and support:
+
+Projects:
+
+[Bellingcat Projects](https://github.com/bellingcat)
+
+[Cyber Detective](https://github.com/cipher387)
+
+[OSINT Framework](https://github.com/lockfale/OSINT-Framework)
+
+[CyberYozh Security Group](https://cyberyozh.com/)
+
+[Sharovatov's Teamlead](https://github.com/sharovatov/teamlead)
+
+[Cybersecurity Frameworks and Maturity Models](https://www.linkedin.com/groups/6624427/)
+
+[Huginn](https://github.com/huginn/huginn)
+
+People:
+
+[Vika Pridatko](https://www.facebook.com/vika.prydatko)
+
+[Irina Shamaeva](https://www.linkedin.com/in/irinashamaeva/)
+
+[Mikhail Torchinsky](https://www.linkedin.com/in/mikhail-torchinskiy/)
+
+[Alexander Litreev](https://twitter.com/alexlitreev)
+
+[Olga Silverman](https://www.linkedin.com/in/olgasilverman/)
+
+[Alisa Tebaeva](https://www.linkedin.com/in/alisa-tebaeva-3a56032/)
+
+[Vladimir Vinnikov](https://www.linkedin.com/in/vladimir-vinnikov-a0278189/)
+
+[Petr Sokolov](https://www.facebook.com/petrpsokolov)
+
+[Alina Runova](https://www.linkedin.com/in/alina-runova-319ab844/)
+
+[Alex Sukhorukkov](https://www.linkedin.com/in/asuhorukov/)
 
 <hr>
 
