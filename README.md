@@ -170,15 +170,19 @@ People:
 
 [Olga Silverman](https://www.linkedin.com/in/olgasilverman/)
 
+[Tatyana Lazareva](https://www.facebook.com/profile.php?id=100000829686292)
+
 [Alisa Tebaeva](https://www.linkedin.com/in/alisa-tebaeva-3a56032/)
 
 [Vladimir Vinnikov](https://www.linkedin.com/in/vladimir-vinnikov-a0278189/)
 
 [Petr Sokolov](https://www.facebook.com/petrpsokolov)
 
+[Olga Pelshe](https://www.facebook.com/olga.pelshe)
+
 [Alina Runova](https://www.linkedin.com/in/alina-runova-319ab844/)
 
-[Alex Sukhorukov](https://www.linkedin.com/in/asuhorukov/)
+[Alex Suhorukov](https://www.linkedin.com/in/asuhorukov/)
 
 <hr>
 
