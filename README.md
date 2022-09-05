@@ -124,6 +124,8 @@ Dec 2021 - Start a [bormaxi-about-hiring](https://github.com/bormaxi8080/bormaxi
 
 Dec 2021 - Close my hiring agency and checkout into NDA place as software developer
 
+May 2021 - Repair this GitHub account from reserve
+
 Jun 2020 - Start a [Ebenya Rodiny](https://www.instagram.com/ebenya_rodiny/) (aka Fucking Motherland) project
 
 Mar 2020 - Compelled Coming Out by private reasons
