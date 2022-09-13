@@ -86,7 +86,7 @@ Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 
 <hr>
 
-### My resume links:
+### My resume:
 
 <hr>
 
