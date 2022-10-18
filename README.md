@@ -94,6 +94,8 @@ Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 
 Continued...
 
+I worked on data processing and quality assurance.
+
 Sep 2022 - Create [linkedin2md repository](https://github.com/bormaxi8080/linkedin2md) illustrates a scheme for building a simple resume/profile database based on a minimalist approach and storing structured profile information in markdown format.
 I built a workflow for converting local files into Markdown.
 
