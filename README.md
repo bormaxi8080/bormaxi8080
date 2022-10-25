@@ -69,24 +69,6 @@ This is a rather non-standard path in a career, but the circumstances have devel
 
 <hr>
 
-### My communities:
-
-Our family channel based on [Marshak's poetry](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA,_%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87)
-
-**- No Morals** (by invite for confirmed users): https://www.facebook.com/groups/netmorali/
-
-Private humorous community, founded in 2015
-
-**- Ebenya Rodiny** (aka Fucking Motherland): https://www.instagram.com/ebenya_rodiny/
-
-One of the largest collections of street art in the world
-
-**- NeLen.In**: https://www.instagram.com/nelen.in/
-
-Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
-
-<hr>
-
 ### My resume:
 
 <hr>
@@ -160,6 +142,24 @@ A lot of different communications and activities aka [figma-hiring-tickets](http
 2004-2006 - Moderator in some hives on [ixbt.com](ixbt.com)
 
 2000-2015 - Programming in various projects
+
+<hr>
+
+### My communities:
+
+Our family channel based on [Marshak's poetry](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA,_%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87)
+
+**- No Morals** (by invite for confirmed users): https://www.facebook.com/groups/netmorali/
+
+Private humorous community, founded in 2015
+
+**- Ebenya Rodiny** (aka Fucking Motherland): https://www.instagram.com/ebenya_rodiny/
+
+One of the largest collections of street art in the world
+
+**- NeLen.In**: https://www.instagram.com/nelen.in/
+
+Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 
 <hr>
 
