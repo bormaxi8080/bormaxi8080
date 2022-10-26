@@ -73,6 +73,16 @@ This is a rather non-standard path in a career, but the circumstances have devel
 
 <hr>
 
+### My contacts:
+
+Twitter: @HiddenJoker
+
+LinkedIn: @maxim-marshak
+
+GitHub: @bormaxi8080
+
+<hr>
+
 ### My projects timeline:
 
 Continued...
@@ -180,14 +190,6 @@ I oppose Russia’s war against Ukraine.
 ![alt text](./img/ukraine.png "Ukraine")
 ![alt text](./img/russia_new.png "New Russia")
 ![alt text](./img/siberia.png "Siberia")
-
-<hr>
-
-### My contacts:
-
-Twitter: @HiddenJoker
-
-LinkedIn: @maxim-marshak
 
 <hr>
 
