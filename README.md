@@ -1,4 +1,4 @@
-Hi all, I am @bormaxi8080 (https://twitter.com/HiddenDjoker) aka Maxim Marshak, sociopathic cat lover, OSINT enthusiast, technical hiring specialist and software developer with Cybersecurity and DevOps activities.
+Hi all, I am @bormaxi8080 (https://twitter.com/HiddenDjoker) aka Maxim Marshak, sociopathic cat lover, OSINT enthusiast, technical hiring specialist and software developer with OSINT, Cybersecurity and DevOps activities.
 
 I Develop in Python, Node.js, Perl, Bash.
 I work in IT recruitment and technical writing.
