@@ -38,7 +38,7 @@ Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
 ### My soft skills and communications:
 
 - International IT recruitment
-- Experience in searching for people, facts from various sources, in monitoring social networks and promoting communities, including closed ones 
+- Experience in searching for people, facts from various sources, in social networks monitoring and promoting communities, including closed ones 
 - Recruitment workflow automation
 
 ### My technical stack:
