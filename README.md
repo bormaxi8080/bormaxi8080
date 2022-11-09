@@ -2,7 +2,7 @@ Hi all, I am @bormaxi8080 (https://twitter.com/HiddenDjoker) aka Maxim Marshak, 
 
 I Develop in Python, Node.js, Perl, Bash.
 I work in IT recruitment and technical writing.
-Write about hiring in IT, Tech, Development, I participate in various professional communities.
+Write about hiring in IT, Tech, Development and Investigations, I participate in various professional communities.
 
 ### Main projects:
 
