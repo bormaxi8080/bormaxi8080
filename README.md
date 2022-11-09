@@ -2,7 +2,7 @@ Hi all, I am @bormaxi8080 (https://twitter.com/HiddenDjoker) aka Maxim Marshak, 
 
 I Develop in Python, Node.js, Perl, Bash.
 I work in IT recruitment and technical writing.
-Write about hiring in IT, Tech, Development and Investigations, I participate in various professional communities.
+Write about hiring in IT, Tech, Development and Investigations, I participate and write in various professional communities.
 
 ### Main projects:
 
@@ -117,7 +117,7 @@ Jun 2022 - Create a new [account on LinkedIn](https://www.linkedin.com/in/maxim-
 
 Jun 2022 - Start a [facebook-ban-phrases](https://github.com/bormaxi8080/facebook-ban-phrases) project, the list of phrases in different languages for which you can get banned on Facebook
 
-Feb 2022 - Create [batu-poll-checker](https://github.com/bormaxi8080/batu-poll-checker) utility for monitoring the results of voting for orangutan Batu in the election of a New Year's mascot in Novosibirsk, Russia, february 2022, with Forbes and other scandal publications. Details is [here](https://www.facebook.com/sergey.a.boyko/posts/2039961386176848)
+Feb 2022 - Create [batu-poll-checker](https://github.com/bormaxi8080/batu-poll-checker) utility for monitoring the results of voting for orangutan Batu in the election of a New Year's mascot in Novosibirsk, Russia, february 2022, with all the world and Russian media wrote about this incident. Details is [here](https://www.facebook.com/sergey.a.boyko/posts/2039961386176848)
 
 Jan 2022 - Worked on the creation of a complex highload email verification system (private)
 
