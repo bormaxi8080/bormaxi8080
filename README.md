@@ -35,13 +35,13 @@ Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
 
 <hr>
 
-### My soft skills and communications:
+### My Soft Skills and Communications:
 
 - International IT recruitment
 - Experience in searching for people, facts from various sources, in social networks monitoring and promoting communities, including closed ones 
 - Recruitment workflow automation
 
-### My technical stack:
+### My Technical Stack:
 
 - Python, Node.js, JavaScript, Perl, Bash
 - PostgreSQL, MongoDB, MySql, Redis, Django, Celery, RabbitMQ
@@ -51,7 +51,7 @@ Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
 - Selenium, Puppeteer, Apify, Playwright, Crawlee and at different times a bunch of all sorts of exotics, mainly integration, for parsing, scraping, crawling and data enrichment
 - Various protocols related to e-mail (POP3, IMAP, MTU logs, verification and validation of addresses through various services, mass mailings)
 
-### Non-core technologies:
+### Non-core Technologies:
 
 - C++ as a secret rarely used skill
 - Java, .NET - at the level of “I can, but without fanaticism”
@@ -66,7 +66,7 @@ Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
 
 <hr>
 
-### My profile notices:
+### My Profile Notices:
 
 Unlike many people who are interested in OSINT and information security, I do not seek to be anonymous, and information about me is open to a reasonable extent. This is a principled position aimed at popularizing research activities and supporting democratic values ​​in the world.
 
@@ -78,11 +78,11 @@ This is a rather non-standard path in a career, but the circumstances have devel
 
 <hr>
 
-### My resume:
+### My Resume:
 
 <hr>
 
-### My contacts:
+### My Contacts:
 
 GitHub:   [@bormaxi8080](https://github.com/bormaxi8080/)
 
@@ -92,9 +92,11 @@ LinkedIn: [@maxim-marshak](https://www.linkedin.com/in/maxim-marshak/)
 
 <hr>
 
-### My projects timeline:
+### My Projects Timeline:
 
 Continued...
+
+I worked on data quality and validation.
 
 I worked on data processing and quality assurance.
 
@@ -164,7 +166,7 @@ A lot of different communications and activities aka [figma-hiring-tickets](http
 
 <hr>
 
-### My communities:
+### My Communities:
 
 Our family channel based on [Marshak's poetry](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA,_%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87)
 
@@ -182,7 +184,7 @@ Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 
 <hr>
 
-### Projects and people I like and support:
+### Projects and People I like and support:
 
 Projects:
 
