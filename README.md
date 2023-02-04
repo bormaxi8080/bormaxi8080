@@ -1,8 +1,7 @@
 Hi all, I am @bormaxi8080 (https://twitter.com/HiddenDjoker) aka Maxim Marshak, sociopathic cat lover, OSINT enthusiast, technical hiring specialist and software developer with Cybersecurity and DevOps activities.
 
-I Develop in Python, Node.js, Perl, Bash.
+I develop research tools and verify public information.
 I work in IT recruitment and technical writing.
-Write about hiring in IT, Tech, Development and Investigations, I participate and write in various professional communities.
 
 ### Main projects:
 
@@ -38,9 +37,9 @@ Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
 
 ### My Soft Skills and Communications:
 
-- International IT recruitment
 - Experience in searching for people, facts from various sources, in social networks monitoring and promoting communities, including closed ones 
 - Recruitment workflow automation
+- International IT recruitment
 
 ### My Technical Stack:
 
