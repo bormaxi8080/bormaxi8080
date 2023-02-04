@@ -96,7 +96,9 @@ LinkedIn: [@maxim-marshak](https://www.linkedin.com/in/maxim-marshak/)
 
 Continued...
 
-I worked on data quality and validation.
+I normalized company records for business research.
+
+I verify public information and organize sources for independent research.
 
 I worked on data processing and quality assurance.
 
