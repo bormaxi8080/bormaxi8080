@@ -21,6 +21,8 @@ I work in IT recruitment and technical writing.
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=bormaxi8080&theme=dark)](https://git.io/streak-stats)
 
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bormaxi8080&theme-dark)
+
 <hr>
 
 ### My social links:
