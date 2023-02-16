@@ -17,6 +17,8 @@ I work in IT recruitment and technical writing.
 
 <hr>
 
+### My statistics:
+
 ![My stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=bormaxi8080&count_private=true&show_icons=true&theme=dark)
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=bormaxi8080&theme=dark)](https://git.io/streak-stats)
