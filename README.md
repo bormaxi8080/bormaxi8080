@@ -17,7 +17,7 @@ I work in IT recruitment and technical writing.
 
 <hr>
 
-### My statistics:
+### My GitHub statistics:
 
 ![My stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=bormaxi8080&count_private=true&show_icons=true&theme=dark)
 
