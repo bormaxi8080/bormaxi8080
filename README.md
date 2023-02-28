@@ -124,7 +124,7 @@ Jun 2022 - Create a new [account on LinkedIn](https://www.linkedin.com/in/maxim-
 
 Jun 2022 - Start a [facebook-ban-phrases](https://github.com/bormaxi8080/facebook-ban-phrases) project, the list of phrases in different languages for which you can get banned on Facebook
 
-Feb 2022 - Create [batu-poll-checker](https://github.com/bormaxi8080/batu-poll-checker) utility for monitoring the results of voting for orangutan Batu in the election of a New Year's mascot in Novosibirsk, Russia, february 2022, with all the world and Russian media wrote about this incident. Details is [here](https://www.facebook.com/sergey.a.boyko/posts/2039961386176848)
+Feb 2022 - Create [batu-poll-checker](https://github.com/bormaxi8080/batu-poll-checker) utility for monitoring the results of voting for orangutan Batu in the election of a New Year's mascot in Novosibirsk, russia, february 2022, with all the world and russian media wrote about this incident. Details is [here](https://www.facebook.com/sergey.a.boyko/posts/2039961386176848)
 
 Jan 2022 - Worked on the creation of a complex highload email verification system (private)
 
@@ -208,7 +208,7 @@ Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 I oppose Russia’s war against Ukraine.
 
 ![alt text](./img/ukraine.png "Ukraine")
-![alt text](./img/russia_new.png "New Russia")
+![alt text](./img/russia_new.png "New russia")
 ![alt text](./img/siberia.png "Siberia")
 
 <hr>
