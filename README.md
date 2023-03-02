@@ -1,4 +1,4 @@
-Hi all, I am @bormaxi8080 (https://twitter.com/HiddenDjoker) aka Maxim Marshak, sociopathic cat lover, OSINT enthusiast, technical hiring specialist and software developer.
+Hi all, I am @bormaxi8080, aka Maxim Marshak, OSINT enthusiast, technical hiring specialist and software developer.
 
 I develop research tools and verify public information.
 I work in IT recruitment and technical writing.
@@ -174,10 +174,6 @@ A lot of different communications and activities aka [figma-hiring-tickets](http
 ### My Communities:
 
 Our family channel based on [Marshak's poetry](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA,_%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87)
-
-**- No Morals** (by invite for confirmed users): https://www.facebook.com/groups/netmorali/
-
-Private humorous community, founded in 2015
 
 **- Ebenya Rodiny** (aka Fucking Motherland): https://www.instagram.com/ebenya_rodiny/
 
