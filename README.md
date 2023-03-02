@@ -27,18 +27,6 @@ I work in IT recruitment and technical writing.
 
 <hr>
 
-### My social links:
-
-GitHub:   [https://github.com/bormaxi8080](https://github.com/bormaxi8080)
-
-Twitter:  [https://twitter.com/HiddenDjoker](https://twitter.com/HiddenDjoker)
-
-LinkedIn: [https://www.linkedin.com/in/maxim-marshak/](https://www.linkedin.com/in/maxim-marshak/)
-
-Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
-
-<hr>
-
 ### My Soft Skills and Communications:
 
 - Experience in searching for people, facts from various sources, in social networks monitoring and promoting communities, including closed ones 
@@ -95,15 +83,27 @@ LinkedIn: [@maxim-marshak](https://www.linkedin.com/in/maxim-marshak/)
 
 <hr>
 
+### My social links:
+
+GitHub:   [https://github.com/bormaxi8080](https://github.com/bormaxi8080)
+
+Twitter:  [https://twitter.com/HiddenDjoker](https://twitter.com/HiddenDjoker)
+
+LinkedIn: [https://www.linkedin.com/in/maxim-marshak/](https://www.linkedin.com/in/maxim-marshak/)
+
+Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
+
+<hr>
+
 ### My Projects Timeline:
 
 Continued...
 
-I normalized company records for business research.
-
 I verify public information and organize sources for independent research.
 
 I worked on data processing and quality assurance.
+
+I normalized company records for business research.
 
 Sep 2022 - Create [linkedin2md repository](https://github.com/bormaxi8080/linkedin2md) illustrates a scheme for building a simple resume/profile database based on a minimalist approach and storing structured profile information in markdown format.
 I built a workflow for converting local files into Markdown.
