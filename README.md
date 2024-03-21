@@ -5,15 +5,17 @@ I work in IT recruitment and technical writing.
 
 ### Main projects:
 
-- [linkedin2md](https://github.com/bormaxi8080/linkedin2md) repository illustrates a scheme for building a simple resume/profile database based on a minimalist approach and storing structured profile information in markdown format
+- [bormaxi8080 OSINT Timeline](https://github.com/bormaxi8080/osint-timeline) weekly newseletter with collection of tools, services and investigationswith collection of tools, services and investigations
 
-- [Telepathy](https://github.com/bormaxi8080/Telepathy), optimized fork Bellingcat's version of Telepathy Telegram OSINT tool
+- [OSINT Repos List](https://github.com/bormaxi8080/github-starred-repos-builder/blob/main/starred_repos.md) of my GitHub Starred Repositories and Users
 
 - [OSINT Framework fork](https://github.com/bormaxi8080/OSINT-Framework), revised and modified version of https://osintframework.com OSINT mindmap service
 
 - [Huginn](https://github.com/huginn/huginn) (private fork commits), a system for building agents that perform automated tasks for you online
 
-- [awesome-ats](https://github.com/bormaxi8080/awesome-ats), list of application tracking systems that helps to store people data and hiring
+- [Telepathy](https://github.com/bormaxi8080/Telepathy), optimized fork Bellingcat's version of Telepathy Telegram OSINT tool
+
+- [linkedin2md](https://github.com/bormaxi8080/linkedin2md) repository illustrates a scheme for building a simple resume/profile database based on a minimalist approach and storing structured profile information in markdown format
 
 <hr>
 
@@ -77,6 +79,8 @@ This is a rather non-standard path in a career, but the circumstances have devel
 
 ### My Contacts:
 
+Twitter [@HiddenJoker](https://twitter.com/HiddenDjoker)
+
 LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 
 <hr>
@@ -97,6 +101,8 @@ LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 
 GitHub:   [https://github.com/bormaxi8080](https://github.com/bormaxi8080)
 
+Twitter:  [https://twitter.com/HiddenDjoker](https://twitter.com/HiddenDjoker)
+
 LinkedIn: [https://www.linkedin.com/in/osintech/](https://www.linkedin.com/in/osintech/)
 
 Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
@@ -108,6 +114,10 @@ Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
 Continued...
 
 I verify public information and organize sources for independent research.
+
+I worked on data quality and validation.
+
+I built data processing pipelines.
 
 I worked on data processing and quality assurance.
 
