@@ -79,7 +79,7 @@ This is a rather non-standard path in a career, but the circumstances have devel
 
 ### My Contacts:
 
-Twitter: [@HiddenJoker](https://twitter.com/HiddenDjoker)
+Twitter: [@OSINTech_](https://twitter.com/@OSINTech_)
 
 LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 
@@ -101,7 +101,7 @@ LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 
 GitHub:   [https://github.com/bormaxi8080](https://github.com/bormaxi8080)
 
-Twitter:  [https://twitter.com/HiddenDjoker](https://twitter.com/HiddenDjoker)
+Twitter:  [https://twitter.com/OSINTech_](https://twitter.com/OSINTech_)
 
 LinkedIn: [https://www.linkedin.com/in/osintech/](https://www.linkedin.com/in/osintech/)
 
