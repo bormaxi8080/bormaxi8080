@@ -209,7 +209,7 @@ Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 
 ### People:
 
-[Vika Pridatko](https://www.facebook.com/vika.prydatko), [Irina Shamaeva](https://www.linkedin.com/in/irinashamaeva/), [Christo Grozev](https://twitter.com/christogrozev), [Polina Kapitonova](https://www.facebook.com/polyzaza), [Alexander Litreev](https://twitter.com/alexlitreev), [Tatyana Lazareva](https://www.facebook.com/profile.php?id=100000829686292), [Susanna Frazier](https://github.com/ohsusannamarie), [Alisa Tebaeva](https://www.linkedin.com/in/alisa-tebaeva-3a56032/), [Vladimir Vinnikov](https://www.linkedin.com/in/vladimir-vinnikov-a0278189/), [Petr Sokolov](https://www.facebook.com/petrpsokolov), [Olga Pelshe](https://www.facebook.com/olga.pelshe), [Alina Runova](https://www.linkedin.com/in/alina-runova-319ab844/), [Alex Suhorukov](https://www.linkedin.com/in/asuhorukov/)
+[Vika Pridatko](https://www.facebook.com/vika.prydatko), [Irina Shamaeva](https://www.linkedin.com/in/irinashamaeva/), [Christo Grozev](https://twitter.com/christogrozev), [Polina Kapitonova](https://www.facebook.com/polyzaza), [Alexander Litreev](https://twitter.com/alexlitreev), [Tatyana Lazareva](https://www.facebook.com/profile.php?id=100000829686292), [Susanna Frazier](https://github.com/ohsusannamarie), [Vladimir Vinnikov](https://www.linkedin.com/in/vladimir-vinnikov-a0278189/), [Petr Sokolov](https://www.facebook.com/petrpsokolov)
 
 ### Stargazers:
 
