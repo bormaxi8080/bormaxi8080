@@ -1,9 +1,12 @@
-Hi all, I am @bormaxi8080, aka Maxim Marshak, OSINT enthusiast, software developer and technical hiring specialist.
+Hi all, I am @bormaxi8080, aka Maxim Marshak, OSINT enthusiast, white hacker, software developer and technical communications specialist.
 
 I develop research tools and verify public information.
+
+I focused on collecting various data about individuals, companies, structures and incidents and develop OSINT solutions related to this topic, as well as a variety of parsers, scrapers, systems for comparing and analyzing poorly structured data. I have extensive experience in hiring in the IT and periodically act as a communicator in various technical communities, and actively participate in open source development.
+
 I work in IT recruitment and technical writing.
 
-### Main projects:
+### Projects Examples:
 
 - [bormaxi8080 OSINT Timeline](https://github.com/bormaxi8080/osint-timeline) weekly newseletter with collection of tools, services and investigations.
 
@@ -35,6 +38,7 @@ I built a workflow for converting local files into Markdown.
 
 - Experience in searching for people, facts from various sources, in social networks monitoring and promoting communities, including closed ones 
 - Data modelling and validation
+- Strong skills in backend development (Python/Ruby/JS/Perl/Bash)
 - International IT recruitment
 
 ### My Technical Stack:
@@ -45,7 +49,7 @@ I built a workflow for converting local files into Markdown.
 - Linux (Ubuntu, Debian, Kali, Amazon Linux, Arch Linux, Parrot OS, Mikrotik OS, CentOS, FreeBSD), MacOS, Windows, Virtualization (VirtualBox, Vagrant, VMWare), Docker - at the level of normal, advanced in places, DevOps. I have a talent to install and configure any software so that it works on any systems and configurations
 - Some frameworks & tools for highload, queuing, mutli threading, multi processing, sharding, etc. for building optimal technical solutions
 - Maltego, Shodan, Telepathy, Sherlock, theHarvester, SpiderFoot, Metasploit, Huginn, and more OSINT frameworks & tools to realize investigations for various resources
-- Selenium, Puppeteer, Apify, Playwright, Crawlee and at different times a bunch of all sorts of exotics, mainly integration, for parsing, scraping, crawling and data enrichment
+- Selenium, Puppeteer and at different times a bunch of all sorts of exotics for parsing, scraping, crawling and data enrichment
 - Various protocols related to e-mail (POP3, IMAP, MTA logs, verification and validation of addresses through various services, mass mailings)
 
 ### Non-core Technologies:
@@ -94,8 +98,6 @@ LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 - [bormaxi8080 OSINT Timeline on GitHub](https://github.com/bormaxi8080/osint-timeline)
 
 - [bormaxi8080 OSINT Featured Timeline on LinkedIn](https://www.linkedin.com/in/osintech/details/featured/)
-
-- [bormaxi8080 OSINT Board](https://start.me/p/X2G0DB/bormaxi8080-osint-board) on start.me
 
 <hr>
 
