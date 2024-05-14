@@ -39,7 +39,7 @@ I built a workflow for converting local files into Markdown.
 - Experience in searching for people, facts from various sources, in social networks monitoring and promoting communities, including closed ones 
 - Data modelling and validation
 - Strong skills in backend development (Python/Ruby/JS/Perl/Bash)
-- International IT recruitment
+- Strong skills in communication and hiring specialists in various career areas, mainly IT. Extensive experience in career OSINT, hiring and relocating specialists, all kinds of communications
 
 ### My Technical Stack:
 
