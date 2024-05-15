@@ -75,8 +75,6 @@ I worked in international IT recruitment. I oppose Russia’s war against Ukrain
 
 I contributed to professional communities in technology and recruitment.
 
-This is a rather non-standard path in a career, but the circumstances have developed.
-
 <hr>
 
 ### My Resume:
