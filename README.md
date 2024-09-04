@@ -229,6 +229,6 @@ I oppose Russia’s war against Ukraine.
 
 ### Donates:
 
-If you like the projects that I do, I will be grateful for donations in private dialgue.
+If you like the projects that I do, I will be grateful for donations in private dialogue.
 
 <hr>
