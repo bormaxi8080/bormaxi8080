@@ -117,7 +117,7 @@ Continued...
 
 Aug 2024 - Pavel Bannikov's Profiling OSINT Course
 
-Apr 2023-Now - OSINT Timelines and Collections activity
+Apr 2023-Now - OSINT Timelines and Collections activities
 
 Jun 2022-Now - OSINT & investigative journalism activities
 
@@ -148,7 +148,7 @@ Jun 2022 - Create a new [account on LinkedIn](https://www.linkedin.com/in/osinte
 
 Jun 2022 - Start a [facebook-ban-phrases](https://github.com/bormaxi8080/facebook-ban-phrases) project, the list of phrases in different languages for which you can get banned on Facebook
 
-Feb 2022 - Create [batu-poll-checker](https://github.com/bormaxi8080/batu-poll-checker) utility for monitoring the results of voting for orangutan Batu in the election of a New Year's mascot in Novosibirsk, russia, february 2022, with all the world and russian media wrote about this incident. Details is [here](https://www.facebook.com/sergey.a.boyko/posts/2039961386176848)
+Feb 2022 - Create [batu-poll-checker](https://github.com/bormaxi8080/batu-poll-checker) utility for monitoring the results of voting for orangutan Batu in the election of a New Year's mascot in Novosibirsk, Russia, february 2022, with all the world and Russian media wrote about this incident. Details is [here](https://www.facebook.com/sergey.a.boyko/posts/2039961386176848)
 
 Jan 2022 - Worked on the creation of a complex highload email verification system (private)
 
@@ -170,7 +170,7 @@ Mar 2020 - Sep 2020 - Compelled Career Break by private reasons
 
 Jun 2019 - Start hiring developers in Improve Group, the best all-time IT company in Novosibirsk, mobile application development. Hiring employees, hiring employees, hiring employees. First I worked under a contract, then in the state. The company closed in 2021
 
-2018-2019 - Moderate AngryHR, the largest HR comminity in russian facebook segment, I think it's not really the best experience in my practice
+2018-2019 - Moderate AngryHR, the largest HR comminity in Russian facebook segment, I think it's not really the best experience in my practice
 
 2018 - Start a [Nelin.in](https://www.instagram.com/nelen.in/) community project
 
@@ -211,11 +211,11 @@ Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 
 ### Projects:
 
-[Bellingcat Projects](https://github.com/bellingcat), [Cyber Detective](https://github.com/cipher387), [OSINT Framework](https://github.com/lockfale/OSINT-Framework), [CyberYozh Security Group](https://cyberyozh.com/), [Huginn](https://github.com/huginn/huginn)
+[takiedela.ru](https://takiedela.ru/), [Provereno.media](https://provereno.media/), [Bellingcat Projects](https://github.com/bellingcat), [Cyber Detective](https://github.com/cipher387), [OSINT Framework](https://github.com/lockfale/OSINT-Framework), [CyberYozh Security Group](https://cyberyozh.com/), [Huginn](https://github.com/huginn/huginn)
 
 ### People:
 
-[Vika Pridatko](https://www.facebook.com/vika.prydatko), [Irina Shamaeva](https://www.linkedin.com/in/irinashamaeva/), [Christo Grozev](https://twitter.com/christogrozev), , [Alexander Litreev](https://twitter.com/alexlitreev), [Tatyana Lazareva](https://www.facebook.com/profile.php?id=100000829686292), [Susanna Frazier](https://github.com/ohsusannamarie), [Vladimir Vinnikov](https://www.linkedin.com/in/vladimir-vinnikov-a0278189/), [Petr Sokolov](https://www.facebook.com/petrpsokolov)
+[Vika Pridatko](https://www.facebook.com/vika.prydatko), [Pavel Bannikov](https://www.facebook.com/pavel.bannikov), [Irina Shamaeva](https://www.linkedin.com/in/irinashamaeva/), [Christo Grozev](https://twitter.com/christogrozev), , [Alexander Litreev](https://twitter.com/alexlitreev), [Tatyana Lazareva](https://www.facebook.com/profile.php?id=100000829686292), [Susanna Frazier](https://github.com/ohsusannamarie), [Vladimir Vinnikov](https://www.linkedin.com/in/vladimir-vinnikov-a0278189/), [Petr Sokolov](https://www.facebook.com/petrpsokolov)
 
 ### Stargazers:
 
