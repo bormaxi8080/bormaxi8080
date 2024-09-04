@@ -1,4 +1,4 @@
-Hi all, I am @bormaxi8080, aka Maxim Marshak, OSINT enthusiast, white hacker, software developer and technical communications specialist.
+Hi all, I am @bormaxi8080, aka Maxim Marshak, OSINT & investigations enthusiast, software developer and technical communications specialist.
 
 I develop research tools and verify public information.
 
