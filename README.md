@@ -77,15 +77,15 @@ I contributed to professional communities in technology and recruitment.
 
 <hr>
 
-### My Resume:
-
-<hr>
-
-### My Contacts:
+### My Contacts / Social Links:
 
 Twitter: [@OSINTech_](https://twitter.com/@OSINTech_)
 
 LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
+
+<hr>
+
+### My Resume:
 
 <hr>
 
@@ -96,14 +96,6 @@ LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 - [bormaxi8080 OSINT Timeline on GitHub](https://github.com/bormaxi8080/osint-timeline)
 
 - [bormaxi8080 OSINT Featured Timeline on LinkedIn](https://www.linkedin.com/in/osintech/details/featured/)
-
-<hr>
-
-### My social links:
-
-Twitter:  [https://twitter.com/OSINTech_](https://twitter.com/OSINTech_)
-
-LinkedIn: [https://www.linkedin.com/in/osintech/](https://www.linkedin.com/in/osintech/)
 
 <hr>
 
