@@ -101,13 +101,9 @@ LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 
 ### My social links:
 
-GitHub:   [https://github.com/bormaxi8080](https://github.com/bormaxi8080)
-
 Twitter:  [https://twitter.com/OSINTech_](https://twitter.com/OSINTech_)
 
 LinkedIn: [https://www.linkedin.com/in/osintech/](https://www.linkedin.com/in/osintech/)
-
-Facebook: [https://www.facebook.com/bormaxi](https://www.facebook.com/bormaxi)
 
 <hr>
 
