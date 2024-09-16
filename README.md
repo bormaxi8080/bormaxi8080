@@ -201,6 +201,8 @@ Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 
 <hr>
 
+**Especially for my friends and opponents:**
+
 I oppose Russia’s war against Ukraine.
 
 <hr>
