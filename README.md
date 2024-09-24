@@ -142,12 +142,6 @@ Jan 2022 - Worked on the creation of a complex highload email verification syste
 
 Jan 2022 - Create a [NMap packet domain list scanner](https://github.com/bormaxi8080/nmap-scanner) utility, some OSINT tools experiments
 
-Dec 2021 - Pull my [ITHRMemes](https://github.com/bormaxi8080/ITHRMemes) humor collection on GitHub (since 2015)
-
-Dec 2021 - Start a some projects and collections, create forks on GitHub. Experiments with tools and bash scripts, aka [emergency-shutdown](https://github.com/bormaxi8080/emergency-shutdown) bash script for MacOS
-
-Dec 2021 - Start a [bormaxi-about-hiring](https://github.com/bormaxi8080/bormaxi-about-hiring) book project (not finished)
-
 Dec 2021 - Close my hiring agency and checkout into NDA place as software developer
 
 May 2021 - Repair this GitHub account from reserve
@@ -169,13 +163,9 @@ Hiring candidates in IT from the middle level.
 I created my own community, for 6 years I gained a lot of connections and insights among different companies at different times in the team from 1 to 6 recruiters.
 Worked with companies such as Exness, Intel, Plesk, DevExperts, Think-Cell and many others.
 
-A lot of different communications and activities aka [figma-hiring-tickets](https://github.com/bormaxi8080/figma-hiring-tickets) and more.
-
-2015 - Start a [No Morals](https://www.facebook.com/groups/netmorali/) humorist private Facebook community
+A lot of different communications and activities.
 
 2013 - [A Pencil Tests](https://www.habrahabr.ru/post/193902/) habr's publication with 1M views
-
-2004-2006 - Moderator in some hives on [ixbt.com](ixbt.com)
 
 2000-2015 - Programming in various projects
 
