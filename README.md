@@ -20,8 +20,6 @@ I work in IT recruitment and technical writing.
 
 I built a workflow for converting local files into Markdown.
 
-- [Ebenya Rodiny (aka Fucking Motherland)](https://www.instagram.com/ebenya_rodiny/), one of the largest collections of graffiti and street art in the world.
-
 <hr>
 
 ### My GitHub statistics:
@@ -148,7 +146,7 @@ Dec 2021 - Close my hiring agency and checkout into NDA place as software develo
 
 May 2021 - Repair this GitHub account from reserve
 
-Jun 2020 - Start a [Ebenya Rodiny](https://www.instagram.com/ebenya_rodiny/) (aka Fucking Motherland) project
+Jun 2020 - Start a [Ebenya Rodiny](https://www.instagram.com/ebenya_rodiny/) (aka Fucking Motherland) project, one of the largest collections of graffiti and street art in the world.
 
 Mar 2020 - Sep 2020 - Compelled Career Break by private reasons
 
