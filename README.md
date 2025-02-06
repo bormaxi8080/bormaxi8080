@@ -101,13 +101,13 @@ LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 
 Continued...
 
-Oct 2024-Now - Began studying at the [Free University](https://freemoscow.university/)
+Sep 2024-Now - Began studying at the [Free University](https://freemoscow.university/)
 
 Aug 2024 - Completed Pavel Bannikov's Profiling OSINT Course
 
 Apr 2023-Now - OSINT Timelines and Collections activities
 
-Jun 2022-Now - OSINT & investigative journalism activities
+Jun 2022-Now - OSINT & investigative Journalism activities
 
 I verify public information and organize sources for independent research.
 
