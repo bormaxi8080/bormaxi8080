@@ -77,9 +77,11 @@ I contributed to professional communities in technology and recruitment.
 
 ### My Contacts / Social Links:
 
-Twitter: [@OSINTech_](https://twitter.com/@OSINTech_)
+Substack: [@osintech](https://osintech.substack.com)
 
 LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
+
+Facebook: [@osintehc](https://www.facebook.com/osintech)
 
 <hr>
 
