@@ -1,4 +1,4 @@
-Hi all, I am @bormaxi8080, aka Maxim Marshak, OSINT & investigations enthusiast, software developer and technical communications specialist.
+Hi all, I am Maxim Marshak, OSINT & investigations enthusiast, software developer and technical communications specialist.
 
 I develop research tools and verify public information.
 
@@ -81,21 +81,19 @@ Substack: [@osintech](https://osintech.substack.com)
 
 LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 
-Facebook: [@osintech](https://www.facebook.com/osintech)
-
 <hr>
 
 ### My Resume:
+
+Available on demand
 
 <hr>
 
 ### My OSINT lists:
 
-- Systematized [List](https://github.com/bormaxi8080/osint-repos-list) of my GitHub starred repositories, same [Lists](https://github.com/bormaxi8080?tab=stars) of stars by categories
-
 - [bormaxi8080 OSINT Timeline on GitHub](https://github.com/bormaxi8080/osint-timeline)
 
-- [bormaxi8080 OSINT Featured Timeline on LinkedIn](https://www.linkedin.com/in/osintech/details/featured/)
+- Systematized [List](https://github.com/bormaxi8080/osint-repos-list) of my GitHub starred repositories, same [Lists](https://github.com/bormaxi8080?tab=stars) of stars by categories
 
 <hr>
 
@@ -103,7 +101,9 @@ Facebook: [@osintech](https://www.facebook.com/osintech)
 
 Continued...
 
-Sep 2024-Now - Began studying at the [Free University](https://freemoscow.university/)
+Sep 2024-Now - Began studying at the Open Literary School
+
+Sep 2024-Now - Began studying at the Free University
 
 Aug 2024 - Completed Pavel Bannikov's Profiling OSINT Course
 
@@ -134,7 +134,7 @@ Jul 2022 - [Telepathy](https://github.com/bormaxi8080/Telepathy) project updates
 
 Jun 2022 - Start some OSINT collections and tools
 
-Jun 2022 - Create a new [account on LinkedIn](https://www.linkedin.com/in/osintech/)
+Jun 2022 - Create a new account on LinkedIn
 
 Jun 2022 - Start a [facebook-ban-phrases](https://github.com/bormaxi8080/facebook-ban-phrases) project, the list of phrases in different languages for which you can get banned on Facebook
 
@@ -148,7 +148,7 @@ Dec 2021 - Close my hiring agency and checkout into NDA place as software develo
 
 May 2021 - Repair this GitHub account from reserve
 
-Jun 2020 - Start a [Ebenya Rodiny](https://www.instagram.com/ebenya_rodiny/) (aka Fucking Motherland) project, one of the largest collections of graffiti and street art in the world.
+Jun 2020 - Start a Ebenya Rodiny (aka Fucking Motherland) project, one of the largest collections of graffiti and street art in the world.
 
 Mar 2020 - Sep 2020 - Compelled Career Break by private reasons
 
@@ -156,7 +156,7 @@ Jun 2019 - Start hiring developers in Improve Group, the best all-time IT compan
 
 2018-2019 - Moderate AngryHR, the largest HR comminity in Russian facebook segment, I think it's not really the best experience in my practice
 
-2018 - Start a [Nelin.in](https://www.instagram.com/nelen.in/) community project
+2018 - Start a Nelin.in community project
 
 2015 - Start a GoodJob Hiring Agency
 
@@ -167,23 +167,9 @@ Worked with companies such as Exness, Intel, Plesk, DevExperts, Think-Cell and m
 
 A lot of different communications and activities.
 
-2013 - [A Pencil Tests](https://www.habrahabr.ru/post/193902/) habr's publication with 1M views
+2013 - A Pencil Tests habr's publication with 1M views
 
 2000-2015 - Programming in various projects
-
-<hr>
-
-### My Communities:
-
-Our family channel based on [Marshak's poetry](https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA,_%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87)
-
-**- Ebenya Rodiny** (aka Fucking Motherland): https://www.instagram.com/ebenya_rodiny/
-
-One of the largest collections of street art in the world
-
-**- NeLen.In**: https://www.instagram.com/nelen.in/
-
-Sarkasm anti-communist photo collection about Vladimir Lenin and the Soviet era
 
 <hr>
 
