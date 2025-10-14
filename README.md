@@ -16,7 +16,7 @@ I work in IT recruitment and technical writing.
 
 - [Huginn](https://github.com/huginn/huginn) (private fork commits), a system for building agents that perform automated tasks for you online.
 
-- [Telepathy](https://github.com/bormaxi8080/Telepathy), optimized fork Bellingcat's version of Telepathy Telegram OSINT tool.
+- [Telepathy](https://github.com/bormaxi8080/Telepathy), optimized fork version of Telepathy Telegram OSINT tool.
 
 I built a workflow for converting local files into Markdown.
 
@@ -95,9 +95,7 @@ Available on demand
 
 Continued...
 
-Sep 2024-Now - Began studying at the Open Literary School
-
-Sep 2024-Now - Began studying at the Free University
+Sep 2024-Now - Began studying at journalism speciality
 
 Aug 2024 - Completed Pavel Bannikov's Profiling OSINT Course
 
@@ -124,11 +122,7 @@ Aug 2022 - Organizing my own OSINT collections
 
 Aug 2022 - [OSINT Framework fork](https://github.com/bormaxi8080/OSINT-Framework)
 
-Jul 2022 - [Telepathy](https://github.com/bormaxi8080/Telepathy) project updates (Bellingcat fork)
-
-Jun 2022 - Start some OSINT collections and tools
-
-Jun 2022 - Create a new account on LinkedIn
+Jul 2022 - [Telepathy](https://github.com/bormaxi8080/Telepathy) project updates
 
 Jun 2022 - Start a [facebook-ban-phrases](https://github.com/bormaxi8080/facebook-ban-phrases) project, the list of phrases in different languages for which you can get banned on Facebook
 
