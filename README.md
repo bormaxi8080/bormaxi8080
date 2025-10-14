@@ -95,6 +95,8 @@ Available on demand
 
 Continued...
 
+Sep 2024-Now - Began studying at the OLSHA Open Literary School
+
 Sep 2024-Now - Began studying at journalism speciality
 
 Aug 2024 - Completed Pavel Bannikov's Profiling OSINT Course
@@ -118,8 +120,6 @@ I built a workflow for converting local files into Markdown.
 
 Aug 2022 - [Huginn](https://github.com/bormaxi8080/huginn) works (private fork commits)
 
-Aug 2022 - Organizing my own OSINT collections
-
 Aug 2022 - [OSINT Framework fork](https://github.com/bormaxi8080/OSINT-Framework)
 
 Jul 2022 - [Telepathy](https://github.com/bormaxi8080/Telepathy) project updates
@@ -134,8 +134,6 @@ Jan 2022 - Create a [NMap packet domain list scanner](https://github.com/bormaxi
 
 Dec 2021 - Close my hiring agency and checkout into NDA place as software developer
 
-May 2021 - Repair this GitHub account from reserve
-
 Jun 2020 - Start a Ebenya Rodiny (aka Fucking Motherland) project, one of the largest collections of graffiti and street art in the world.
 
 Mar 2020 - Sep 2020 - Compelled Career Break by private reasons
@@ -143,8 +141,6 @@ Mar 2020 - Sep 2020 - Compelled Career Break by private reasons
 Jun 2019 - Start hiring developers in Improve Group, the best all-time IT company in Novosibirsk, mobile application development. Hiring employees, hiring employees, hiring employees. First I worked under a contract, then in the state. The company closed in 2021
 
 2018-2019 - Moderate AngryHR, the largest HR comminity in Russian facebook segment, I think it's not really the best experience in my practice
-
-2018 - Start a Nelin.in community project
 
 2015 - Start a GoodJob Hiring Agency
 
