@@ -107,11 +107,11 @@ Jun 2022-Now - OSINT & investigative Journalism activities
 
 I verify public information and organize sources for independent research.
 
-I worked on data quality and validation.
-
 I built data processing pipelines.
 
 I worked on data processing and quality assurance.
+
+I worked on data quality and validation.
 
 I normalized company records for business research.
 
