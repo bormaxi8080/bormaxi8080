@@ -97,7 +97,7 @@ Sep 2024-Now - Began studying at the OLSHA Open Literary School
 
 Sep 2024-Now - Began studying at journalism speciality
 
-Aug 2024 - Completed Pavel Bannikov's Profiling OSINT Course
+Aug 2024, Sep 2025 - Completed Pavel Bannikov's Profiling OSINT Courses
 
 Apr 2023-Now - OSINT Timelines and Collections activities
 
