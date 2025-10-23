@@ -140,7 +140,7 @@ Jun 2019 - Start hiring developers in Improve Group, the best all-time IT compan
 
 2018-2019 - Moderate one of largest HR communities in Russian facebook segment.
 
-2015 - Start a GoodJob Hiring Agency
+2015 - Start a Hiring Agency
 
 I managed an IT recruitment agency specializing in international hiring.
 Hiring candidates in IT from the middle level.
