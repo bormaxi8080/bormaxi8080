@@ -95,21 +95,19 @@ Available on demand
 
 Continued...
 
+Aug 2025-Now - Tesari.AI (https://tesari.ai/). OSINT Engineer & Library Curator
+
 Sep 2024-Now - Began studying at the OLSHA Open Literary School
 
-Sep 2024-Now - Began studying at journalism speciality
+Sep 2024-Now - Began studying at Journalism speciality
 
 Aug 2024, Sep 2025 - Completed Pavel Bannikov's Profiling OSINT Courses
 
 Apr 2023-Now - OSINT Timelines and Collections activities
 
-Jun 2022-Now - OSINT & investigative Journalism activities
-
 I verify public information and organize sources for independent research.
 
 I built data processing pipelines.
-
-I worked on data processing and quality assurance.
 
 I worked on data quality and validation.
 
