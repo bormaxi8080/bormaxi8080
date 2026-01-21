@@ -165,6 +165,8 @@ I oppose Russia’s war against Ukraine.
 
 ### Donates:
 
+[![Buy Me a Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/bormaxi8080)
+
 If you like the projects that I do, I will be grateful for donations in private dialogue.
 
 <hr>
