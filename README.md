@@ -1,10 +1,12 @@
+# OSINTech GitHub Page
+
 Hi all, I am Maxim Marshak, OSINT & investigations enthusiast, software developer and technical communications specialist.
 
-With over 4 years of experience, I specialize in OSINT, internal investigations, and research and development (R&D). At Tesari AI, I contribute as an OSINT Engineer and library curator, ensuring the effective collection and management of data for actionable insights. My work is rooted in leveraging advanced methodologies to support investigative processes and organizational objectives. 
+With over 4 years of experience in OSINT, I specialize in internal investigations, and research and development (R&D). At Tesari AI, I contribute as an OSINT Engineer and library curator, ensuring the effective collection and management of data for actionable insights. My work is rooted in leveraging advanced methodologies to support investigative processes and organizational objectives.
 
 My expertise encompasses the development of OSINT solutions, including parsers, scrapers, and systems for analyzing unstructured data. I am skilled in backend technologies such as Python, Ruby, JavaScript, Perl, and Bash, and have a solid foundation in database management and DevOps practices. Driven by a passion for research and innovation, I strive to enhance data-driven decision-making and investigative capabilities.
 
-### Projects Examples:
+## Projects Examples
 
 - [OSINTech's Timeline](https://github.com/bormaxi8080/osint-timeline) weekly newsletter with collection of tools, services and investigations.
 
@@ -16,22 +18,22 @@ My expertise encompasses the development of OSINT solutions, including parsers, 
 
 I built a workflow for converting local files into Markdown.
 
-<hr>
+---
 
-### My GitHub statistics:
+## My GitHub statistics
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bormaxi8080&theme=github_dark)
 
-<hr>
+---
 
-### My Soft Skills and Communications:
+## My Soft Skills and Communications
 
-- Experience in searching for people, facts from various sources, in social networks monitoring and promoting communities, including closed ones 
+- Experience in searching for people, facts from various sources, in social networks monitoring and promoting communities, including closed ones
 - Data modelling and validation
 - Strong skills in backend development (Python/Ruby/JS/Perl/Bash)
 - Strong skills in communication and hiring specialists in various career areas, mainly IT. Extensive experience in career OSINT, hiring and relocating specialists, all kinds of communications
 
-### My Technical Stack:
+## My Technical Stack
 
 - Python, Node.js, JavaScript, Ruby, Perl, Bash
 - PostgreSQL, MongoDB, MySql, Redis, Django, Celery, RabbitMQ
@@ -42,7 +44,7 @@ I built a workflow for converting local files into Markdown.
 - Selenium, Puppeteer and at different times a bunch of all sorts of exotics for parsing, scraping, crawling and data enrichment
 - Various protocols related to e-mail (POP3, IMAP, MTA logs, verification and validation of addresses through various services, mass mailings)
 
-### Non-core Technologies:
+## Non-core Technologies
 
 - C++ as a secret rarely used skill
 - Java, .NET - at the level of “I can, but without fanaticism”
@@ -51,9 +53,9 @@ I built a workflow for converting local files into Markdown.
 - Delphi, Embarcadero, VBScript as oldfag )
 - UX, Figma, CSS, Styles - I can make it nice if needed
 
-<hr>
+---
 
-### My Profile Notices:
+### My Profile Notices
 
 Unlike many people who are interested in OSINT and information security, I do not seek to be anonymous, and information about me is open to a reasonable extent. This is a principled position aimed at popularizing research activities and supporting democratic values ​​in the world.
 
@@ -61,23 +63,23 @@ I worked in international IT recruitment. I oppose Russia’s war against Ukrain
 
 I contributed to professional communities in technology and recruitment.
 
-<hr>
+---
 
-### My Contacts / Social Links:
+### My Contacts / Social Links
 
 Substack: [@osintech](https://osintech.substack.com)
 
 LinkedIn: [@osintech](https://www.linkedin.com/in/osintech/)
 
-<hr>
+---
 
-### My Resume:
+## My Resume
 
 Available on demand
 
-<hr>
+---
 
-### My OSINT lists:
+## My OSINT lists
 
 - [OSINTech's Timeline on GitHub](https://github.com/bormaxi8080/osint-timeline)
 
@@ -85,13 +87,13 @@ Available on demand
 
 - [OSINT Dashboard](https://github.com/bormaxi8080/osint-dashboard) for start.me service
 
-<hr>
+---
 
-### My Projects Timeline:
+## My Projects Timeline
 
 Continued...
 
-Aug 2025-Now - Tesari.AI (https://tesari.ai/). OSINT Engineer & Library Curator
+Aug 2025-Now - [Tesari.AI](https://tesari.ai/). OSINT Engineer & Library Curator
 
 - Contributed as an OSINT Engineer and library curator at Tesari AI, focusing on data collection and management.
 
@@ -155,18 +157,21 @@ A lot of different communications and activities.
 
 2000-2015 - Programming in various projects
 
-<hr>
+---
 
 **Especially for my friends and opponents:**
 
 I oppose Russia’s war against Ukraine.
 
-<hr>
+I provide consulting and hands-on support in open-source intelligence (OSINT), investigative research, and data-driven analysis.
+Expertise includes OSINT investigations, custom tooling and workflows, data collection and scraping, people and corporate intelligence (KYC, background research), and support for investigative journalism and research communities.
 
-### Donates:
+---
+
+## Donates
 
 [![Buy Me a Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/bormaxi8080)
 
 If you like the projects that I do, I will be grateful for donations in private dialogue.
 
-<hr>
+---
