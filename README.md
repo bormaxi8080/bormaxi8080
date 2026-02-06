@@ -155,6 +155,8 @@ I verify public information and organize sources for independent research.
 
 I built data processing pipelines.
 
+![alt text](img/service.jpeg)
+
 I worked on data quality and validation.
 
 I normalized company records for business research.
