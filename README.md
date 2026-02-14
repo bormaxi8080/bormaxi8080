@@ -151,6 +151,8 @@ Continued...
 
 **Apr 2023 / Now:** OSINT Timelines and Collections activities
 
+![alt text](img/timelines.jpg)
+
 I verify public information and organize sources for independent research.
 
 I built data processing pipelines.
@@ -176,6 +178,8 @@ I built a workflow for converting local files into Markdown.
 ![alt text](img/telepathy.png)
 
 **2022:** Start a [facebook-ban-phrases](https://github.com/bormaxi8080/facebook-ban-phrases) project, the list of phrases in different languages for which you can get banned on Facebook
+
+![alt text](img/blya.jpg)
 
 **Feb 2022:** Create [batu-poll-checker](https://github.com/bormaxi8080/batu-poll-checker) utility for monitoring the results of voting for orangutan Batu in the election of a New Year's mascot in Novosibirsk, Russia, february 2022, with all the world and Russian media wrote about this incident.
 
@@ -215,6 +219,8 @@ A lot of different communications and activities.
 ![alt text](img/pencil.png)
 
 **2000 / 2015:** Software Development in various projects.
+
+![alt text](img/tk.jpg)
 
 ---
 
