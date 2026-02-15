@@ -185,8 +185,6 @@ I built a workflow for converting local files into Markdown.
 
 ![alt text](img/batu.png)
 
-**Jan 2022:** Worked on the creation of a complex highload email verification system (private)
-
 **Jan 2022:** Create a [NMap packet domain list scanner](https://github.com/bormaxi8080/nmap-scanner) utility, some OSINT tools experiments
 
 ![alt text](img/nmap.png)
