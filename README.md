@@ -160,7 +160,7 @@ Focus:
 - searchable and portable records;
 - long-term maintainability of research data.
 
-* For more project see [OSINTech Projects Change Log](CHANGELOG.md)
+For my full projects list see [OSINTech Projects Change Log](CHANGELOG.md)
 
 ---
 
