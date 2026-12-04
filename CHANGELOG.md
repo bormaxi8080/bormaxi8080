@@ -8,6 +8,18 @@ Last reviewed against the profile README: **20 November 2026**.
 
 ## 2026
 
+### 3 Dec 2026 — aioproxy-check: Async Proxy Validation
+
+An asynchronous Python toolkit for validating HTTP(S) and SOCKS proxy lists and recording observed exit IPs. The 0.5.0 update adds offline reporting on observed IP inventories and comparisons across saved runs.
+
+[Public repository](https://github.com/bormaxi8080/aioproxy-check)
+
+### 2 Dec 2026 — fbclid-decoder: Offline Click Identifier Inspection
+
+An offline browser tool and Python CLI for inspecting Facebook and Instagram click identifiers in URLs. It parses recognized fields for URL provenance analysis and digital forensics without fetching the submitted URL.
+
+[Public repository](https://github.com/bormaxi8080/fbclid-decoder)
+
 ### 20 Nov 2026 — Portfolio documentation update
 
 The profile now presents eight selected projects with screenshots: Oriol v.2, Oriol v.1, UFO Archive, OSINT Repos Intelligence Dataset, Source Credibility Overlay, Epstein Archive Parser, theOA, and linkedin2md. TheOA appears immediately before linkedin2md.
