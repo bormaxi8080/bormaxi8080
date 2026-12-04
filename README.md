@@ -132,6 +132,8 @@ My broader engineering background includes legacy systems, integrations, databas
 
 ## Additional tools & experiments
 
+- [aioproxy-check](https://github.com/bormaxi8080/aioproxy-check): an asynchronous Python toolkit for validating HTTP(S) and SOCKS proxy lists and reporting on observed exit IPs.
+- [fbclid-decoder](https://github.com/bormaxi8080/fbclid-decoder): an offline browser tool and Python CLI for inspecting Facebook and Instagram click identifiers in URLs.
 - [just-ai](https://github.com/bormaxi8080/just-ai): my extension of the upstream `just` command runner, adding project-context analysis, local command-risk checks, and optional AI assistance. Upstream attribution and fork details are documented in the repository.
 - [fcc-model-check](https://github.com/bormaxi8080/fcc-model-check): diagnostics for model availability and routing between FCC and NVIDIA NIM.
 - [Scam Surface Mapper](https://github.com/bormaxi8080/Scam-Surface-Mapper): a modified fork for mapping web infrastructure in OSINT research.
