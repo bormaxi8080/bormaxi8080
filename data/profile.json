@@ -1,0 +1,75 @@
+{
+  "name": "Maxim Marshak",
+  "role": "Data & AI Engineer",
+  "line": "Web scraping · Browser automation · Data analysis · OSINT",
+  "intro": "I build systems that collect data from complex websites, turn documents into searchable records and check AI findings against the original sources.",
+  "bio": "I have 20+ years of software engineering experience, including 5+ years focused on OSINT and investigative research. My work spans legacy software, recruitment databases, web automation and evidence-based research.",
+  "contacts": {
+    "Upwork": "https://www.upwork.com/freelancers/~0193a24bbe412ac7d0",
+    "Freelancer.com": "https://www.freelancer.com/u/maximm46",
+    "Apify": "https://apify.com/marshak",
+    "LinkedIn": "https://www.linkedin.com/in/osintech/",
+    "Xing": "https://www.xing.com/profile/Maxim_Marshak",
+    "Substack": "https://osintech.substack.com/"
+  },
+  "support": "https://buymeacoffee.com/osintech",
+  "email": "",
+  "principles": [
+    "I work openly under my real identity and support independent research, investigative journalism, human-rights work, and democratic civic initiatives.",
+    "I oppose Russia’s war against Ukraine."
+  ],
+  "more": [
+    {
+      "name": "aioproxy-check",
+      "url": "https://github.com/bormaxi8080/aioproxy-check",
+      "summary": "an asynchronous Python toolkit for validating HTTP(S) and SOCKS proxy lists and reporting on observed exit IPs."
+    },
+    {
+      "name": "fbclid-decoder",
+      "url": "https://github.com/bormaxi8080/fbclid-decoder",
+      "summary": "an offline browser tool and Python CLI for inspecting Facebook and Instagram click identifiers in URLs."
+    },
+    {
+      "name": "just-ai",
+      "url": "https://github.com/bormaxi8080/just-ai",
+      "summary": "my extension of the upstream `just` command runner, adding project-context analysis, local command-risk checks, and optional AI assistance. Upstream attribution and fork details are documented in the repository."
+    },
+    {
+      "name": "fcc-model-check",
+      "url": "https://github.com/bormaxi8080/fcc-model-check",
+      "summary": "diagnostics for model availability and routing between FCC and NVIDIA NIM."
+    },
+    {
+      "name": "Scam Surface Mapper",
+      "url": "https://github.com/bormaxi8080/Scam-Surface-Mapper",
+      "summary": "a modified fork for mapping web infrastructure in OSINT research."
+    },
+    {
+      "name": "IP & Location Widget",
+      "url": "https://github.com/bormaxi8080/location-widget",
+      "summary": "a lightweight widget for start.me boards."
+    },
+    {
+      "name": "Martin",
+      "url": "https://github.com/bormaxi8080/martin-codex-pet",
+      "summary": "an experimental animated companion for Codex Desktop."
+    }
+  ],
+  "research": "**OSINTech’s Timeline** is a weekly collection of OSINT tools, services, datasets, investigations, and research methods, maintained since 2023. It combines source monitoring, manual review, classification, and publication.\n\n[Timeline archive on GitHub](https://github.com/bormaxi8080/osint-timeline) · [OSINTech’s OSINT Anatomy on Substack](https://osintech.substack.com/) · [Start Here](https://osintech.substack.com/p/start-here-a-guide-to-osintechs-osint)\n\n**Evidentia / Sourcely:** research and engineering around source verification, evidence organization, data processing, and AI-assisted investigative workflows.\n\n**Tesari.AI (2025–2026)** OSINT engineering and research-data curation, including collection, source coverage, enrichment, data-quality assessment, and QA of generated investigative reports.",
+  "stack": "| Area | Tools and methods |\n| --- | --- |\n| Collection | Python, Playwright, Puppeteer, Camoufox, HTTP APIs, scraping and crawling |\n| Data | SQL, PostgreSQL, ClickHouse, JSON/CSV, normalization, enrichment, deduplication |\n| Backend | TypeScript/JavaScript, Node.js, Django, REST APIs, Celery, RabbitMQ |\n| Automation | Bash, Ruby, Perl, Docker, Linux, AWS |\n| AI-assisted workflows | LLM extraction and classification, coding agents, source-based verification |\n\nMy broader engineering background includes legacy systems, integrations, databases, infrastructure, and software in C/C++, Java/.NET, PHP, and other stacks.",
+  "workflow": "source collection → parsing and extraction → normalization and enrichment → validation and deduplication → structured data → research and analysis.",
+  "skills": [
+    "Data analysis",
+    "Web scraping",
+    "Browser automation",
+    "Applied AI",
+    "OSINT",
+    "Backend"
+  ],
+  "types": [
+    "Tools & platforms",
+    "Research & archives",
+    "Directories",
+    "Prototypes"
+  ]
+}
