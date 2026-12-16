@@ -2,7 +2,7 @@
 
 A chronological archive of selected projects, research activities, experiments, tools, and technical work featured in the [OSINTech GitHub profile](README.md). Historical entries retain their original dates; later status updates distinguish current scope, availability, and maturity from earlier concepts.
 
-Last reviewed against the profile README: **20 November 2026**.
+The original dates and illustrations are preserved. [Original profile](https://github.com/bormaxi8080/bormaxi8080/tree/profile-before-portfolio-2026-12-16)
 
 ---
 
@@ -44,7 +44,7 @@ The documented design began on 28 October 2026; UI Prototype 0.3.0 was updated o
 
 ### 14 Nov 2026 — OSINT Repos Intelligence Dataset
 
-The full dated snapshot contains **4,484 repositories** covering OSINT, data collection, automation, infrastructure, and security research. The [public repository](https://github.com/bormaxi8080/osint-repos-list) provides a **100-record sample** and the Python generator; [full release and access details](https://osintech.substack.com/p/osint-repos-intelligence-dataset-62b) are published separately.
+The full dated snapshot contains **4,484 repositories** covering OSINT, data collection, automation, infrastructure, and security research. The collection is private. The historical release included a **100-record sample** and a Python generator. [full release and access details](https://osintech.substack.com/p/osint-repos-intelligence-dataset-62b) are published separately.
 
 The generator collects GitHub metadata and produces JSON, Markdown, PDF, topic lists, and start.me bookmarks. Dated snapshots support comparison of newly added repositories.
 
@@ -114,7 +114,7 @@ A structured snapshot of the [U.S. Department of War UFO archive](https://www.wa
 
 **Input:** public web archive. **Work:** crawling, extraction, normalization, and organization. **Output:** a reusable machine-readable research snapshot.
 
-[Public collection case study](https://github.com/bormaxi8080/dow-ufo-archive) — workflow documentation; downloadable JSON is not currently included. The JSON screenshot below shows metadata from the **14 June 2026 snapshot, containing 294 records**.
+[Public collection case study](https://github.com/bormaxi8080/dow-ufo-archive) now includes JSON, CSV and a notebook for the separate 5 June 2026 snapshot of 222 records. The JSON screenshot below shows metadata from the **14 June 2026 snapshot, containing 294 records**.
 
 ![UFO archive source material example](img/uap_colorado.png)
 
@@ -250,7 +250,7 @@ IonaFlow is a news intelligence platform combining comprehensive source coverage
 
 An earlier release of the repository-metadata collection, originally presented as the OSINT Repos Intelligence Pack, covering more than 3,000 GitHub repositories and their creators.
 
-The project is now presented as the **OSINT Repos Intelligence Dataset**. The [public repository](https://github.com/bormaxi8080/osint-repos-list) contains the generator and a 100-record sample; full snapshots have separate [release and access details](https://osintech.substack.com/p/osint-repos-intelligence-dataset-62b). See the 14 November 2026 entry above for the 4,484-repository snapshot.
+The project is now presented as the **OSINT Repos Intelligence Dataset**. The collection is private. For the historical release, full snapshots have separate [release and access details](https://osintech.substack.com/p/osint-repos-intelligence-dataset-62b). See the 14 November 2026 entry above for the 4,484-repository snapshot.
 
 ![Early OSINT Repos Intelligence Pack cover](img/int-pack-638px.webp)
 
