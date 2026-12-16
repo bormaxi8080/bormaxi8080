@@ -5,3 +5,6 @@ Icon?
 .obsidian*
 .exe
 .dll
+_site/
+node_modules/
+.qa/

@@ -41,7 +41,13 @@
       "Browser automation",
       "OSINT"
     ],
-    "category": "Research & archives"
+    "category": "Research & archives",
+    "flow": [
+      "Agency pages",
+      "Oriol v.1",
+      "JSON & CSV",
+      "Notebook"
+    ]
   },
   {
     "id": "kameleo",
@@ -76,7 +82,13 @@
       "Browser automation",
       "Backend"
     ],
-    "category": "Tools & platforms"
+    "category": "Tools & platforms",
+    "flow": [
+      "Task revision",
+      "Scheduler",
+      "Runner",
+      "Execution log"
+    ]
   },
   {
     "id": "epstein",
@@ -113,7 +125,14 @@
       "OSINT",
       "Backend"
     ],
-    "category": "Research & archives"
+    "category": "Research & archives",
+    "flow": [
+      "PDF",
+      "OCR",
+      "LLM extraction",
+      "Quote checks",
+      "Review"
+    ]
   },
   {
     "id": "ou",
@@ -147,7 +166,12 @@
     "skills": [
       "Data analysis"
     ],
-    "category": "Research & archives"
+    "category": "Research & archives",
+    "flow": [
+      "Observations",
+      "Orbital solution",
+      "Interactive atlas"
+    ]
   },
   {
     "id": "oriol",
@@ -186,7 +210,12 @@
       "OSINT",
       "Backend"
     ],
-    "category": "Tools & platforms"
+    "category": "Tools & platforms",
+    "flow": [
+      "Scenario",
+      "Browser or HTTP",
+      "Structured records"
+    ]
   },
   {
     "id": "sco",
@@ -221,7 +250,13 @@
       "OSINT",
       "Backend"
     ],
-    "category": "Tools & platforms"
+    "category": "Tools & platforms",
+    "flow": [
+      "Page URL",
+      "API checks",
+      "Signals",
+      "Manual review"
+    ]
   },
   {
     "id": "browsers",
@@ -255,7 +290,12 @@
       "Browser automation",
       "OSINT"
     ],
-    "category": "Directories"
+    "category": "Directories",
+    "flow": [
+      "Source review",
+      "Classification",
+      "Comparison"
+    ]
   },
   {
     "id": "ats",
@@ -287,7 +327,12 @@
     "skills": [
       "Data analysis"
     ],
-    "category": "Directories"
+    "category": "Directories",
+    "flow": [
+      "Employer sites",
+      "Tagged resources",
+      "Market filters"
+    ]
   },
   {
     "id": "repos",
@@ -319,7 +364,12 @@
       "Web scraping",
       "OSINT"
     ],
-    "category": "Directories"
+    "category": "Directories",
+    "flow": [
+      "Metadata",
+      "Dated snapshot",
+      "Change report"
+    ]
   },
   {
     "id": "timeline",
@@ -354,7 +404,12 @@
       "Data analysis",
       "OSINT"
     ],
-    "category": "Research & archives"
+    "category": "Research & archives",
+    "flow": [
+      "Monitoring",
+      "Editorial review",
+      "Weekly issue"
+    ]
   },
   {
     "id": "pravda",
@@ -388,7 +443,12 @@
       "Browser automation",
       "OSINT"
     ],
-    "category": "Prototypes"
+    "category": "Prototypes",
+    "flow": [
+      "URL",
+      "Snapshot",
+      "Evidence review"
+    ]
   },
   {
     "id": "theoa",
@@ -421,7 +481,13 @@
       "Data analysis",
       "OSINT"
     ],
-    "category": "Prototypes"
+    "category": "Prototypes",
+    "flow": [
+      "Source",
+      "Entity",
+      "Relationship",
+      "Review"
+    ]
   },
   {
     "id": "linkedin",
@@ -452,6 +518,11 @@
       "Web scraping",
       "OSINT"
     ],
-    "category": "Tools & platforms"
+    "category": "Tools & platforms",
+    "flow": [
+      "PDF & JSON",
+      "Normalization",
+      "Markdown"
+    ]
   }
 ]

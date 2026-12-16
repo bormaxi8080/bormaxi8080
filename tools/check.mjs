@@ -1,0 +1,67 @@
+import {chromium,webkit} from 'playwright'
+import {pathToFileURL} from 'node:url'
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+import {projects,events,profile,images} from './model.mjs'
+const browser=await (process.env.WEBKIT?webkit:chromium).launch(process.env.CHROME?{executablePath:process.env.CHROME}:{})
+const tab=await browser.newPage({viewport:{width:1180,height:950}})
+const errors=[]
+tab.on('pageerror',e=>errors.push(e.message))
+tab.on('requestfailed',r=>{if(!r.failure().errorText.includes('ABORT'))errors.push(r.url())})
+tab.setDefaultTimeout(4000)
+const base=pathToFileURL('_site/index.html').href
+const go=async hash=>{
+ await tab.goto(base+'#'+hash)
+ await tab.waitForFunction(hash=>location.hash==='#'+hash,hash)
+ await tab.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))
+}
+const fit=async()=>assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),tab.url())
+fs.mkdirSync('.qa',{recursive:true})
+try{
+ await go('home')
+ await tab.waitForSelector('.tile')
+ await tab.screenshot({path:'.qa/home.png'})
+ await tab.click('#theme')
+ await tab.click('[href="#projects"]')
+ await tab.waitForSelector('#search')
+ await tab.fill('#search','OCR')
+ assert.equal(await tab.locator('.row').count(),1)
+ await tab.click('.row')
+ await tab.waitForSelector('.case')
+ await tab.click('.shots button:first-child')
+ await tab.waitForSelector('dialog[open]')
+ await tab.keyboard.press('Escape')
+ await tab.click('#theme')
+ for(const w of projects){
+  await go('project/'+w.id)
+  assert.equal(await tab.textContent('.case h1'),w.name)
+ }
+ await go('connections/oriol')
+ await tab.waitForSelector('.linked')
+ await tab.click('.linked a')
+ await go('history')
+ assert.equal(await tab.locator('.entry').count(),events.length)
+ await tab.click('#years button')
+ await tab.waitForSelector('#years button[aria-pressed=true]')
+ assert.equal(await tab.locator('.entry').count(),events.filter(e=>e.year<=2015).length)
+ await go('history?view=index')
+ assert.equal(await tab.locator('.os-hist').count(),events.length)
+ await go('history?view=gallery')
+ assert.equal(await tab.locator('.tile').count(),events.length)
+ await go('projects?view=grid')
+ assert.equal(await tab.locator('.tile').count(),projects.length)
+ await tab.setViewportSize({width:1050,height:800})
+ await tab.locator('.tile img').evaluateAll(list=>Promise.all(list.map(im=>{im.loading='eager';return im.decode()})))
+ await tab.screenshot({path:'.qa/cards.png',fullPage:true})
+ for(const width of [320,390,768,1130]){
+  await tab.setViewportSize({width,height:860})
+  for(const route of ['home','projects','history','history?view=gallery','connections/theoa','project/sco','about']){
+   await go(route);await fit()
+   if(width===390&&route==='home')await tab.screenshot({path:'.qa/phone.png'})
+  }
+ }
+ for(const href of [...Object.values(profile.contacts),profile.support,'mailto:'+profile.email])assert(await tab.locator('footer a[href="'+href+'"]').count(),href)
+ for(const file of images)assert(await tab.evaluate(async file=>{const img=new Image();img.src='img/'+file;await img.decode();return img.naturalWidth>0},file),file)
+ assert.deepEqual(errors,[])
+ console.log('All cases, history modes, navigation, contacts, images and responsive checks passed.')
+}finally{await browser.close()}
