@@ -1,0 +1,14 @@
+{
+  "name": "osintech-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node tools/readme.mjs && node tools/build.mjs",
+    "pdf": "node tools/print.mjs && node tools/stamp.mjs",
+    "test": "node tools/readme.mjs --check && node tools/build.mjs && node tools/check.mjs",
+    "publish:prepare": "npm run pdf && npm run build && npm test"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}
