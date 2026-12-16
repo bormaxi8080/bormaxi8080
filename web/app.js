@@ -169,6 +169,7 @@ function render(){
   }
   list()
  }
+ $('main').dataset.route=location.hash
  if(route==='main')$('main').focus()
  else if(route==='support')$('foot').scrollIntoView()
  else window.scrollTo(0,0)

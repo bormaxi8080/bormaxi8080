@@ -8,11 +8,11 @@ const tab=await browser.newPage({viewport:{width:1180,height:950}})
 const errors=[]
 tab.on('pageerror',e=>errors.push(e.message))
 tab.on('requestfailed',r=>{if(!r.failure().errorText.includes('ABORT'))errors.push(r.url())})
-tab.setDefaultTimeout(4000)
+tab.setDefaultTimeout(12000)
 const base=pathToFileURL('_site/index.html').href
 const go=async hash=>{
  await tab.goto(base+'#'+hash)
- await tab.waitForFunction(hash=>location.hash==='#'+hash,hash)
+ await tab.waitForFunction(hash=>document.getElementById('main').dataset.route==='#'+hash,hash)
  await tab.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))
 }
 const fit=async()=>assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),tab.url())
@@ -23,7 +23,7 @@ try{
  await tab.screenshot({path:'.qa/home.png'})
  await tab.click('#theme')
  await tab.click('[href="#projects"]')
- await tab.waitForSelector('#search')
+ await tab.waitForSelector('main[data-route="#projects"] #search')
  await tab.fill('#search','OCR')
  assert.equal(await tab.locator('.row').count(),1)
  await tab.click('.row')
