@@ -26,6 +26,8 @@ This creates the PDF and fingerprint in output/pdf/, updates README.md, builds _
 
 For copy-only iteration run npm run build. Check PDF page breaks before publishing print changes. The PDF test stops on overflow. The workflow reuses a committed PDF when the print inputs and file match its checksum. Only the sync job writes generated documents on main. A concurrent push cannot be overwritten by a force push.
 
+After building, install the pinned Python packages listed in the Pages workflow and run `python3 -I .github/check_public.py`. Review screenshots visually for text within pixels. The automated checks cover text, PDF links and selected metadata. Keep the current contact destinations in the baseline.
+
 ## Navigation
 
 Use #projects, #projects?skill=Applied%20AI, #project/oriol, #history?year=2022, #history?view=gallery, #connections/oriol and #about. Search updates the shareable URL. Press / to search or Escape to dismiss an image. The theme preference stays in the browser.
