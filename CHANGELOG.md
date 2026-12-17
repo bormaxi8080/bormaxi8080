@@ -9,7 +9,7 @@ A chronological archive of selected projects, research activities, experiments, 
 
 ### 17 Dec 2026 — Publication checks
 
-Check contact links, PDF text and image metadata before publishing the portfolio.
+Check contact links, PDF text and image metadata before publishing the portfolio. Install the checker in a separate workflow step.
 
 ### 17 Dec 2026 — Portfolio and contact update
 
