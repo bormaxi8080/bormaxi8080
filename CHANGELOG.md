@@ -8,6 +8,10 @@ The original dates and illustrations are preserved. [Original profile](https://g
 
 ## 2026
 
+### 17 Dec 2026 — Portfolio rights checks
+
+- Check license notices, media and dependency files in CI. See the [rights review procedure](.github/RIGHTS_REVIEW.md).
+
 ### 3 Dec 2026 — aioproxy-check: Async Proxy Validation
 
 An asynchronous Python toolkit for validating HTTP(S) and SOCKS proxy lists and recording observed exit IPs. The 0.5.0 update adds offline reporting on observed IP inventories and comparisons across saved runs.
