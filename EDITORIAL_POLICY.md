@@ -1,6 +1,6 @@
 # OSINTech Editorial Policy
 
-**Maxim Marshak** · 17 December 2026 · [OSINT Anatomy](https://osintech.substack.com/) · [Timeline](https://github.com/bormaxi8080/osint-timeline) · [GitHub](https://github.com/bormaxi8080)
+**Maxim Marshak** · 18 December 2026 · [OSINT Anatomy](https://osintech.substack.com/) · [Timeline](https://github.com/bormaxi8080/osint-timeline) · [GitHub](https://github.com/bormaxi8080)
 
 I publish under my own name. I want you to be able to follow a claim back to its source, see how I reached my conclusion and tell me where I got it wrong.
 

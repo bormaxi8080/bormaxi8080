@@ -11,7 +11,7 @@ I build systems that collect data from complex websites, turn documents into sea
 
 ## Project History
 
-**[46 entries · 2000–2026](https://bormaxi8080.github.io/bormaxi8080/#history)** · [Gallery](https://bormaxi8080.github.io/bormaxi8080/#history?view=gallery) · [Index](https://bormaxi8080.github.io/bormaxi8080/#history?view=index) · [Connections](https://bormaxi8080.github.io/bormaxi8080/#connections) · [Original archive](CHANGELOG.md)
+**[47 entries · 2000–2026](https://bormaxi8080.github.io/bormaxi8080/#history)** · [Gallery](https://bormaxi8080.github.io/bormaxi8080/#history?view=gallery) · [Index](https://bormaxi8080.github.io/bormaxi8080/#history?view=index) · [Connections](https://bormaxi8080.github.io/bormaxi8080/#connections) · [Original archive](CHANGELOG.md)
 
 [2000–15](https://bormaxi8080.github.io/bormaxi8080/#history?period=2000) · [2016–21](https://bormaxi8080.github.io/bormaxi8080/#history?period=2016) · [2022](https://bormaxi8080.github.io/bormaxi8080/#history?period=2022) · [2023–25](https://bormaxi8080.github.io/bormaxi8080/#history?period=2023) · [2026](https://bormaxi8080.github.io/bormaxi8080/#history?period=2026)
 
@@ -20,6 +20,7 @@ I build systems that collect data from complex websites, turn documents into sea
 
 **2026**
 
+- [18 Dec 2026 — Editorial principles](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#18-dec-2026--editorial-principles)
 - [17 Dec 2026 — Project gallery update](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#17-dec-2026--project-gallery-update)
 - [17 Dec 2026 — Publication checks](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#17-dec-2026--publication-checks)
 - [17 Dec 2026 — Portfolio and contact update](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#17-dec-2026--portfolio-and-contact-update)

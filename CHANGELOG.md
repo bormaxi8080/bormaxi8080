@@ -7,6 +7,10 @@ A chronological archive of selected projects, research activities, experiments, 
 
 ## 2026
 
+### 18 Dec 2026 — Editorial principles
+
+Clarified how I choose assignments, protect sources and assess evidence across my portfolio and newsletter.
+
 ### 17 Dec 2026 — Project gallery update
 
 Refreshed the selection of screenshots used in project pages and historical entries.
