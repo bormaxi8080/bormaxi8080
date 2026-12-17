@@ -30,7 +30,7 @@ $('theme').onclick=()=>{
 }
 $('intro').innerHTML=`<div class="os-over">${escapeHTML(p.role)} · OSINT</div><h1>${escapeHTML(p.name)}</h1><p class="os-lead">${escapeHTML(p.intro)}</p>`+
  group(link('mailto:'+p.email,'Get in touch ↗')+link('#about','Background →')+link('#support','Support'),'os-flex os-cta')
-$('foot').innerHTML=`<div class="os-support" id="support"><div><strong>Support OSINTech</strong><span class="os-fine">Help keep the public archives and weekly digest up to date.</span></div>${link(p.support,'Buy me a coffee ↗','')}</div>`+group(contacts,'os-flex foot')
+$('foot').innerHTML=`<div class="os-support" id="support"><div><strong>Support OSINTech</strong><span class="os-fine">Help keep the public archives and weekly digest up to date.</span></div>${link(p.support,'Buy me a coffee ↗','')}</div>`+group(link('#editorial-policy','Editorial policy')+contacts,'os-flex foot')
 $('span').textContent=events.length+' entries · '+periods[0].start+'–'+periods.at(-1).end
 $('os-number').textContent=projects.length
 document.querySelector('[data-home]').onclick=()=>location.hash='projects'
@@ -94,7 +94,7 @@ function about(){
  return title('About '+p.name)+para(p.bio)+para('In 2015 I started a recruitment agency specializing in international hiring. In 2022 my work expanded into OSINT and investigative journalism. Since 2023 I’ve curated a weekly digest of tools, methods and investigations.')+
  group(contacts)+title('How I work')+para(p.workflow)+stack.map(([a,b])=>`<p><strong>${escapeHTML(a)}</strong> · ${escapeHTML(b)}</p>`).join('')+
  para(p.stack.split('\n').at(-1))+title('Research & publications')+p.research.split('\n\n').map(x=>x.startsWith('[')?group(lines([...x.matchAll(/\[(.*?)\]\((https.*?)\)/g)].map(m=>m.slice(1)))):para(x.replaceAll('**',''))).join('')+
- title('Professional principles')+p.principles.map(para).join('')+link('#history','Explore my project history →')
+ title('Professional principles')+p.principles.map(para).join('')+group(link('#editorial-policy','Read my editorial policy →')+link('#history','Explore my project history →'))
 }
 function detail(w){
  const records=events.filter(e=>e.project===w.id)
@@ -142,16 +142,20 @@ function render(){
  if($('viewer').open)$('viewer').close()
  const [route,qs]=location.hash.slice(1).split('?')
  ;[page,key]=route.split('/')
- if(!['projects','project','history','about','connections'].includes(page))page='home'
+ if(!['projects','project','history','about','connections','editorial-policy'].includes(page))page='home'
  params=new URLSearchParams(qs)
  const hist=page==='history', home=page==='home', item=project(key)
- document.title=(item?.name||({home:p.name,history:'Project History',connections:'Connections',about:'About '+p.name}[page]||'Projects'))+' · OSINTech'
+ document.title=(item?.name||({home:p.name,history:'Project History',connections:'Connections','editorial-policy':'Editorial policy',about:'About '+p.name}[page]||'Projects'))+' · OSINTech'
  $('hero').hidden=!(home||page==='projects')
  $('years').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(hist&&params.get('period')===String(periods[i].start))))
  $('kinds').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(params.get('category')===String(i))))
  document.querySelectorAll('.os-tabs a').forEach(a=>a.classList.toggle('active',a.hash==='#'+(page==='project'||home?'projects':page)))
  $('controls').replaceChildren()
- if(page==='about'||page==='project'||page==='connections'){
+ if(page==='editorial-policy'){
+  const source=link(repo+'/blob/main/EDITORIAL_POLICY.md','Markdown on GitHub ↗')
+  const changes=link(repo+'/commits/main/EDITORIAL_POLICY.md','Revision history ↗')
+  $('results').innerHTML='<article class="story policy">'+window.portfolio.policy+group(source+changes)+'</article>'
+ }else if(page==='about'||page==='project'||page==='connections'){
   $('results').innerHTML=group(page==='about'?about():page==='connections'?graph(item||projects[0]):item?detail(item):link('#projects','Browse projects'),'story')
  }else{
   const view=params.get('view')||(hist?'timeline':page==='home'?'grid':'list')

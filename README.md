@@ -5,7 +5,7 @@
 
 I build systems that collect data from complex websites, turn documents into searchable records and check AI findings against the original sources.
 
-**[Explore my portfolio](https://bormaxi8080.github.io/bormaxi8080/)** · [Project History](#project-history) · [Download PDF](https://github.com/bormaxi8080/bormaxi8080/raw/main/output/pdf/Maxim-Marshak-Portfolio.pdf) · [About](#background) · [Contact](#contact--support)
+**[Explore my portfolio](https://bormaxi8080.github.io/bormaxi8080/)** · [Project History](#project-history) · [Download PDF](https://github.com/bormaxi8080/bormaxi8080/raw/main/output/pdf/Maxim-Marshak-Portfolio.pdf) · [About](#background) · [Editorial policy](EDITORIAL_POLICY.md) · [Contact](#contact--support)
 
 [Upwork](https://www.upwork.com/freelancers/~0193a24bbe412ac7d0) · [Freelancer.com](https://www.freelancer.com/u/maximm46) · [Apify](https://apify.com/marshak) · [LinkedIn](https://www.linkedin.com/in/osintech/) · [Xing](https://www.xing.com/profile/Maxim_Marshak) · [Substack](https://osintech.substack.com/)
 
@@ -331,6 +331,10 @@ My broader engineering background includes legacy systems, integrations, databas
 I work openly under my real identity and support independent research, investigative journalism, human-rights work, and democratic civic initiatives.
 
 I oppose Russia’s war against Ukraine.
+
+[Editorial policy](EDITORIAL_POLICY.md) · [Read on my portfolio](https://bormaxi8080.github.io/bormaxi8080/#editorial-policy)
+
+How I verify findings, label paid placements and collaborations, protect sources and correct the record.
 
 ## Contact & support
 

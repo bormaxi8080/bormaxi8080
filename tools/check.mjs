@@ -36,6 +36,12 @@ try{
   await go('project/'+w.id)
   assert.equal(await tab.textContent('.case h1'),w.name)
  }
+ await tab.click('.os-tabs a[href="#editorial-policy"]')
+ await tab.waitForSelector('article.policy')
+ assert.equal(await tab.textContent('.policy h1'),'OSINTech Editorial Policy')
+ assert.equal(await tab.locator('.policy ol li').count(),6)
+ assert.equal(await tab.locator('.policy a[href="mailto:'+profile.email+'"]').count(),1)
+ assert.match(await tab.innerText('.policy'),/Unpaid collaboration/)
  await go('connections/oriol')
  await tab.waitForSelector('.linked')
  await tab.click('.linked a')
@@ -55,7 +61,7 @@ try{
  await tab.screenshot({path:'.qa/cards.png',fullPage:true})
  for(const width of [320,390,768,1130]){
   await tab.setViewportSize({width,height:860})
-  for(const route of ['home','projects','history','history?view=gallery','connections/theoa','project/sco','about']){
+  for(const route of ['home','projects','history','history?view=gallery','connections/theoa','project/sco','about','editorial-policy']){
    await go(route);await fit()
    if(width===390&&route==='home')await tab.screenshot({path:'.qa/phone.png'})
   }
