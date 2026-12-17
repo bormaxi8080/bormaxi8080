@@ -30,7 +30,6 @@
     "photos": [
       "uap_1.png",
       "uap_colorado.png",
-      "uap_2.png",
       "uap_3.png"
     ],
     "question": "How can a researcher reproduce a search across seven agencies?",
@@ -456,8 +455,8 @@
     "note": "The bilingual UI prototype uses fictional records. Each relationship can point back to evidence. AI-assisted analysis is part of the design and has yet to be implemented. A preliminary API contract and Python scaffold accompany the prototype. The demo has no live backend.",
     "links": [
       [
-        "UI preview",
-        "https://github.com/bormaxi8080/bormaxi8080/blob/main/img/theoa-ui-prototype.jpg"
+        "Contact on LinkedIn",
+        "https://www.linkedin.com/in/osintech/"
       ]
     ],
     "related": [
@@ -468,7 +467,6 @@
     "stack": "Data modelling · OpenAPI · Python",
     "role": "Research workspace design",
     "photos": [
-      "theoa-ui-prototype.jpg",
       "oa.jpeg",
       "oa2.jpeg"
     ],

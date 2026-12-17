@@ -7,6 +7,10 @@ A chronological archive of selected projects, research activities, experiments, 
 
 ## 2026
 
+### 17 Dec 2026 — Project gallery update
+
+Refreshed the selection of screenshots used in project pages and historical entries.
+
 ### 17 Dec 2026 — Publication checks
 
 Check contact links, PDF text and image metadata before publishing the portfolio. Install the checker in a separate workflow step.
@@ -49,7 +53,6 @@ An OSINT research-system concept for organizing people, organizations, source ma
 
 The documented design began on 28 October 2026; UI Prototype 0.3.0 was updated on 3 November 2026. The June entry below preserves earlier visual identity concepts.
 
-<a href="img/theoa-ui-prototype.jpg"><img src="img/theoa-ui-prototype.jpg" alt="theOA knowledge-base UI prototype with fictional demonstration data" width="760"></a>
 
 *Knowledge-base screen captured in DuckDuckGo — UI Prototype 0.3.0, fictional data, no backend connection.*
 
@@ -85,7 +88,6 @@ The architecture separates the control plane from task execution across runners 
 
 [fcc-model-check](https://github.com/bormaxi8080/fcc-model-check) is a Bash health-check utility for validating model routing between Free Claude Code (FCC) and NVIDIA NIM.
 
-![alt text](img/fcc-model-check.png)
 
 ### Jun 2026 — Evidentia / Sourcely
 
@@ -131,7 +133,6 @@ A structured snapshot of the [U.S. Department of War UFO archive](https://www.wa
 
 ![UFO Archive JSON snapshot metadata](img/uap_1.png)
 
-![UFO Archive structured record example](img/uap_2.png)
 
 ![UFO Archive additional project screenshot](img/uap_3.png)
 
