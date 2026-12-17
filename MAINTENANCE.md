@@ -5,7 +5,7 @@ Edit the sources below. A push to main runs the checks, publishes GitHub Pages a
 - [Project records](data/projects.json) control case copy, role, status, skills, cover, steps, links, related cases and photos. Order determines placement. Set featured to true to include the case on the home page. Use stable lowercase IDs. List private work only through approved public descriptions, screenshots and walkthrough requests.
 - [Profile](data/profile.json) contains contacts, principles, category names, background, smaller tools and the stack. Edit the additional biographical narrative in web/app.js and print-specific text in tools/print.mjs when relevant.
 - [History](CHANGELOG.md) feeds the history views directly. Add one level-three heading per entry in the form “Month YYYY — Title”, then the original text and image references under img/. Use a three-letter English month. Map the exact heading text to a case ID in [history links](data/history-links.json). Keep existing headings stable for historical anchors.
-- [Baseline](data/baseline.json) guards historical records, contact destinations, works and media from accidental removal. The original is tagged profile-before-portfolio-2026-12-16.
+- [Baseline](data/baseline.json) guards historical records, contact destinations, works and media from accidental removal.
 - [Artwork](assets/README.md) describes the brand. All data in this repository and Pages output is public. The OSINT Repos List code and full dataset are outside this project.
 
 ## Editorial policy

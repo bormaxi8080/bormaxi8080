@@ -52,7 +52,7 @@ Sponsors can check facts about their own products. They have no veto over indepe
 
 ## Corrections, updates and replies
 
-[Message me on LinkedIn](https://www.linkedin.com/in/osintech/) with the URL, the specific claim or record ID and, if possible, a source. For sensitive matters, start with a brief description. Keep private evidence out of public issues, comments and pull requests.
+[Message me on LinkedIn](https://www.linkedin.com/in/osintech/) or reply to a newsletter with the URL, the specific claim or record ID and, if possible, a source. For sensitive matters, start with a brief description. Keep private evidence out of public issues, comments and pull requests.
 
 - **Correction.** If I made a material error, I date the correction, explain what was wrong, give the corrected information and say whether it changes the conclusion. I update the versions I control and record dataset corrections in the changelog.
 - **Update.** If the facts changed after publication, I date the new information and preserve the original time frame.

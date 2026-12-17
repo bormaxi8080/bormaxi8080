@@ -1,6 +1,8 @@
 {
   "revision": "profile-before-portfolio-2026-12-16",
   "titles": [
+    "17 Dec 2026 — Portfolio and contact update",
+    "17 Dec 2026 — Portfolio rights checks",
     "3 Dec 2026 — aioproxy-check: Async Proxy Validation",
     "2 Dec 2026 — fbclid-decoder: Offline Click Identifier Inspection",
     "20 Nov 2026 — Portfolio documentation update",
@@ -28,9 +30,10 @@
     "Dec 2025 — ABCs of Prompt Engineering",
     "Apr 2023 / Now — OSINT Timelines and Collections",
     "Aug 2024 / Sep 2025 — Profiling OSINT Courses",
-    "Jun 2022 / Now — OSINT & Investigative Journalistic Activities",
+    "2022 / Now — Independent OSINT Research & Investigative Journalism",
     "2022–2025 — Data Processing",
     "2022–2024 — Data Quality & Validation",
+    "2023 — Business Information Processing",
     "Sep 2022 — linkedin2md: Structured Profile Data Migration",
     "2022 — Huginn",
     "2022 — OSINT Framework",
@@ -39,7 +42,7 @@
     "Feb 2022 — batu-poll-checker",
     "Jan 2022 — NMap Packet Domain List Scanner",
     "Jun 2020 — Ebenya Rodiny",
-    "2015 — Hiring Agency",
+    "2015 — IT Recruitment & International Hiring",
     "2013 — Pencil Test",
     "2000 / 2015 — Software Development in Various Projects"
   ],
@@ -50,7 +53,6 @@
     "https://www.linkedin.com/in/osintech/",
     "https://www.xing.com/profile/Maxim_Marshak",
     "https://osintech.substack.com/",
-    "",
     "https://buymeacoffee.com/osintech"
   ],
   "art": [
@@ -59,7 +61,6 @@
     "img/uap_1.png",
     "img/repos-list.png",
     "img/sco.png",
-    "img/ea.png",
     "img/theoa-ui-prototype.jpg",
     "img/martin.gif",
     "img/fcc-model-check.png",
@@ -94,7 +95,6 @@
     "img/cr-3.png",
     "img/ssm.png",
     "img/locus_500px.jpeg",
-    "img/ea2.png",
     "img/iona-1.png",
     "img/iona-2.png",
     "img/iona-3.png",
@@ -108,7 +108,6 @@
     "img/telepathy.png",
     "img/nmap.png",
     "img/ebenya.png",
-    "img/hiring-ticket.png",
     "img/pencil.png",
     "img/tk.jpg"
   ],

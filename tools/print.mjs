@@ -7,8 +7,8 @@ validate()
 const e=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const a=(url,label)=>`<a href="${e(url)}">${e(label)} ↗</a>`
 const group=(s)=>`<div class="links">${s}</div>`
-const mail=a('mailto:'+p.email,p.email)
-const links=group(mail+Object.entries(p.contacts).map(([name,url])=>a(url,name)).join(''))
+const contact=a(p.contacts.LinkedIn,'Contact on LinkedIn')
+const links=group(Object.entries(p.contacts).map(([name,url])=>a(url,name)).join(''))
 const lead=`<img src="../assets/cover.png" class="cover"><div class="body">
 <small>ENGINEERING PORTFOLIO &nbsp; / &nbsp; OSINTECH</small>
 <h1>From source to analysis</h1><p class="lead">${e(p.intro)}</p>
@@ -37,8 +37,8 @@ for(const [k,category] of p.types.entries()){
 }
 pages.push(`<small>BACKGROUND &nbsp; / &nbsp; OSINTECH</small><h1>Project history</h1>
 <div class="years">${[
- ['2000–2015','Software development, the Pencil Test article and a recruitment agency specializing in international hiring.'],
- ['2020–2021','A street art collection.'],
+ ['2000–2015','Software development, the Pencil Test article and international IT recruitment.'],
+ ['2020–2021','Street art archives and independent research.'],
  ['2022','OSINT projects, documentation work, data migration and contributions to open-source tools.'],
  ['2023–2025','Weekly OSINT digests, research training and work on source coverage and data quality at Tesari.AI.'],
  ['2026','Browser orchestration, document processing, investigative workspaces and interactive research archives.']
@@ -70,7 +70,7 @@ article p{margin:6px 0}article .links{font-size:13px;margin:7px 0 0}
 .count4 article h2{font-size:20px}.count4 article p{margin:5px 0}.tools{font:12px Arial;color:#46625f}
 .years{margin-bottom:15px}.years div{display:grid;grid-template-columns:128px 1fr;padding:11px 0;border-top:1px solid #c8dbd3}
 .count3 article{font-size:15px;padding:26px 0}.count2 article{font-size:15px}aside{background:#f0f5f3;padding:22px;margin-top:24px}aside h2{margin:0}
-</style><body>${pages.map((body,i)=>`<section>${i?'<div class="top"><b><img src="../assets/mark-on-light.svg">OSINTech</b>MAXIM MARSHAK / ENGINEERING PORTFOLIO</div>':''}<main>${body}</main><footer>${a(site,'Interactive portfolio')}${mail}<span>0${i+1} / 0${pages.length}</span></footer></section>`).join('')}</body></html>`
+</style><body>${pages.map((body,i)=>`<section>${i?'<div class="top"><b><img src="../assets/mark-on-light.svg">OSINTech</b>MAXIM MARSHAK / ENGINEERING PORTFOLIO</div>':''}<main>${body}</main><footer>${a(site,'Interactive portfolio')}${contact}<span>0${i+1} / 0${pages.length}</span></footer></section>`).join('')}</body></html>`
 fs.mkdirSync('.qa',{recursive:true})
 fs.mkdirSync('output/pdf',{recursive:true})
 fs.writeFileSync('.qa/portfolio.html',html)

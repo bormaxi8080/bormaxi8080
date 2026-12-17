@@ -33,14 +33,14 @@ export function validate(){
     assert(fs.existsSync('assets/portfolio/'+cover+'.png'),cover)
     assert(skills.length && skills.every(x=>profile.skills.includes(x)) && profile.types.includes(category),id)
     assert(related.every(x=>ids.has(x)&&x!==id)&&question&&Array.isArray(photos),id)
-    for(const [,url] of links) assert(['https:','mailto:'].includes(new URL(url).protocol),url)
+    for(const [,url] of links) assert(['https:'].includes(new URL(url).protocol),url)
   }
   for(const e of events)assert(e.name && e.year>=2000 && (!e.project||ids.has(e.project)),e.title)
   for(const key of [...Object.keys(links),...baseline.titles])assert(events.some(e=>e.title===key),key)
   for(const path of images)assert(/^[\w.-]+\.(jpg|jpeg|png|gif|webp)$/i.test(path)&&fs.existsSync('img/'+path),path)
   for(const path of baseline.art)assert(images.has(path.slice(4)),path)
   for(const item of baseline.work)assert(ids.has(item)||profile.more.some(m=>m.url===item),item)
-  for(const address of baseline.contacts)assert([profile.email,profile.support,...Object.values(profile.contacts)].includes(address),address)
+  for(const address of baseline.contacts)assert([profile.support,...Object.values(profile.contacts)].includes(address),address)
   assert(!JSON.stringify([projects,profile,events]).includes('github.com/bormaxi8080/osint-repos-list'))
   console.log(projects.length,'cases,',events.length,'entries,',images.size,'unique illustrations,',baseline.contacts.length,'contact/support destinations verified')
 }

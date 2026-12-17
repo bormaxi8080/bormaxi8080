@@ -5,7 +5,7 @@ validate()
 const link=(name,href)=>`[${name}](${href})`
 const nav=items=>items.map(([n,u])=>link(n,u)).join(' · ')
 const full=projects.filter(w=>w.featured)
-const contacts=nav([...Object.entries(p.contacts),[p.email,'mailto:'+p.email]])
+const contacts=nav(Object.entries(p.contacts))
 const card=w=>`<details>
 <summary><b>${w.name}</b> · ${w.status}</summary>
 
@@ -61,7 +61,7 @@ ${projects.map(card).join('\n\n')}
 
 ${p.bio}
 
-[Full background](${site}#about) · [Early engineering and recruitment work](${site}#history?period=2000) · [Pre-redesign profile](${repo}/tree/profile-before-portfolio-2026-12-16)
+[Full background](${site}#about) · [Early engineering and recruitment work](${site}#history?period=2000)
 
 **Workflow** · ${p.workflow}
 
@@ -90,13 +90,15 @@ How I verify findings, label paid placements and collaborations, protect sources
 
 ## Contact & support
 
+[Message me on LinkedIn](https://www.linkedin.com/in/osintech/) for work inquiries and corrections.
+
 ${contacts}
 
 [![Support OSINTech on Buy Me a Coffee](assets/support.png)](${p.support})
 
 [Portfolio source and publishing guide](MAINTENANCE.md)
 `
-for(const link of [p.email,...Object.values(p.contacts),p.support,...p.more.map(m=>m.url)])assert(md.includes(link),link)
+for(const link of [...Object.values(p.contacts),p.support,...p.more.map(m=>m.url)])assert(md.includes(link),link)
 assert(!md.includes('undefined'))
 if(process.argv.includes('--check'))assert.equal(fs.readFileSync('README.md','utf8'),md)
 else fs.writeFileSync('README.md',md)

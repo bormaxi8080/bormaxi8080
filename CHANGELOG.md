@@ -2,11 +2,14 @@
 
 A chronological archive of selected projects, research activities, experiments, tools, and technical work featured in the [OSINTech GitHub profile](README.md). Historical entries retain their original dates; later status updates distinguish current scope, availability, and maturity from earlier concepts.
 
-The original dates and illustrations are preserved. [Original profile](https://github.com/bormaxi8080/bormaxi8080/tree/profile-before-portfolio-2026-12-16)
 
 ---
 
 ## 2026
+
+### 17 Dec 2026 — Portfolio and contact update
+
+Updated project summaries, selected illustrations and the contact route across the profile, website and PDF.
 
 ### 17 Dec 2026 — Portfolio rights checks
 
@@ -228,13 +231,7 @@ Fork of Pavel Bannikov's repository **Locus** is an app for geolocating photos a
 
 ### Jan 2026 — Epstein Archive Parser: Investigative Document Processing
 
-A private toolkit for acquisition and processing of the U.S. DOJ Epstein Archives: automated downloading, PDF parsing, duplicate detection, redaction analysis, and extraction for investigative review. The project processed approximately **89 GB of source material**.
-
-**Private repository · Technical walkthrough available on request.** Processing figures and interpretation of redaction-analysis outputs require the relevant snapshot and methodology. Redaction analysis is not presented as proof that hidden text was recovered.
-
-![Epstein Archive source materials and processing overview](img/ea.png)
-
-![Historical archive folder-size comparison](img/ea2.png)
+I built a toolkit for indexing public documents, extracting text from PDFs, detecting duplicates and checking citations against source passages.
 
 ### Jan 2026 — IonaFlow
 
@@ -291,25 +288,25 @@ Completed [@paulpogoda](https://github.com/paulpogoda) Profiling OSINT Courses
 
 ## 2022–2024
 
-### Jun 2022 / Now — OSINT & Investigative Journalistic Activities
+### 2022 / Now — Independent OSINT Research & Investigative Journalism
 
-I verify public information and organize sources for independent research.
+I verify public information, compare documents and organize evidence for public-interest research. I document my methods so other researchers can check the results.
 
 ### 2022–2025 — Data Processing
 
-I built data processing pipelines.
+I built pipelines to process and organize large datasets.
 
 ### 2022–2024 — Data Quality & Validation
 
-I worked on data quality and validation.
+I built workflows for normalization, validation and duplicate detection across datasets.
+
+### 2023 — Business Information Processing
 
 I normalized company records for business research.
 
 ### Sep 2022 — linkedin2md: Structured Profile Data Migration
 
-[linkedin2md](https://github.com/bormaxi8080/linkedin2md) is a workflow for transforming heterogeneous professional-profile data into portable Markdown, JSON, PDF, and related research records.
-
-The project demonstrates format conversion, entity-centric organization, searchable records, and integration with Markdown/Obsidian workflows. It is an experimental workflow with documented limitations.
+[linkedin2md](https://github.com/bormaxi8080/linkedin2md) converts local JSON Resume files into Markdown profiles for offline research and PDF export.
 
 ### 2022 — Huginn
 
@@ -353,19 +350,9 @@ Start a Ebenya Rodiny project, one of the largest collections of graffiti and st
 
 ![alt text](img/ebenya.png)
 
-### 2015 — Hiring Agency
+### 2015 — IT Recruitment & International Hiring
 
-I managed an IT recruitment agency specializing in international hiring.
-
-Hiring candidates in IT from the middle level.
-
-I created my own community, for 6 years I gained a lot of connections and insights among different companies at different times in the team from 1 to 6 recruiters.
-
-Worked with companies such as Exness, Intel, Plesk, DevExperts, Think-Cell and many others.
-
-A lot of different communications and activities.
-
-![alt text](img/hiring-ticket.png)
+I founded and managed an IT recruitment agency specializing in engineering recruitment, international hiring and recruitment automation.
 
 ### 2013 — Pencil Test
 

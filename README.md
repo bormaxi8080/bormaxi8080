@@ -11,7 +11,7 @@ I build systems that collect data from complex websites, turn documents into sea
 
 ## Project History
 
-**[45 entries · 2000–2026](https://bormaxi8080.github.io/bormaxi8080/#history)** · [Gallery](https://bormaxi8080.github.io/bormaxi8080/#history?view=gallery) · [Index](https://bormaxi8080.github.io/bormaxi8080/#history?view=index) · [Connections](https://bormaxi8080.github.io/bormaxi8080/#connections) · [Original archive](CHANGELOG.md)
+**[44 entries · 2000–2026](https://bormaxi8080.github.io/bormaxi8080/#history)** · [Gallery](https://bormaxi8080.github.io/bormaxi8080/#history?view=gallery) · [Index](https://bormaxi8080.github.io/bormaxi8080/#history?view=index) · [Connections](https://bormaxi8080.github.io/bormaxi8080/#connections) · [Original archive](CHANGELOG.md)
 
 [2000–15](https://bormaxi8080.github.io/bormaxi8080/#history?period=2000) · [2016–21](https://bormaxi8080.github.io/bormaxi8080/#history?period=2016) · [2022](https://bormaxi8080.github.io/bormaxi8080/#history?period=2022) · [2023–25](https://bormaxi8080.github.io/bormaxi8080/#history?period=2023) · [2026](https://bormaxi8080.github.io/bormaxi8080/#history?period=2026)
 
@@ -20,6 +20,7 @@ I build systems that collect data from complex websites, turn documents into sea
 
 **2026**
 
+- [17 Dec 2026 — Portfolio and contact update](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#17-dec-2026--portfolio-and-contact-update)
 - [17 Dec 2026 — Portfolio rights checks](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#17-dec-2026--portfolio-rights-checks)
 - [3 Dec 2026 — aioproxy-check: Async Proxy Validation](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#3-dec-2026--aioproxy-check-async-proxy-validation)
 - [2 Dec 2026 — fbclid-decoder: Offline Click Identifier Inspection](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2-dec-2026--fbclid-decoder-offline-click-identifier-inspection)
@@ -51,13 +52,16 @@ I build systems that collect data from complex websites, turn documents into sea
 - [Aug 2025 / May 2026 — Tesari.AI](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#aug-2025--may-2026--tesariai)
 - [Aug 2024 / Sep 2025 — Profiling OSINT Courses](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#aug-2024--sep-2025--profiling-osint-courses)
 - [Apr 2023 / Now — OSINT Timelines and Collections](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#apr-2023--now--osint-timelines-and-collections)
+- [2023 — Business Information Processing](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2023--business-information-processing)
 
 **2022**
 
 - [Sep 2022 — linkedin2md: Structured Profile Data Migration](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#sep-2022--linkedin2md-structured-profile-data-migration)
-- [Jun 2022 / Now — OSINT & Investigative Journalistic Activities](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#jun-2022--now--osint--investigative-journalistic-activities)
 - [Feb 2022 — batu-poll-checker](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#feb-2022--batu-poll-checker)
 - [Jan 2022 — NMap Packet Domain List Scanner](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#jan-2022--nmap-packet-domain-list-scanner)
+- [2022 / Now — Independent OSINT Research & Investigative Journalism](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2022--now--independent-osint-research--investigative-journalism)
+- [2022–2025 — Data Processing](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#20222025--data-processing)
+- [2022–2024 — Data Quality & Validation](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#20222024--data-quality--validation)
 - [2022 — Huginn](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2022--huginn)
 - [2022 — OSINT Framework](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2022--osint-framework)
 - [2022 — Telepathy](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2022--telepathy)
@@ -69,7 +73,7 @@ I build systems that collect data from complex websites, turn documents into sea
 
 **2000–15**
 
-- [2015 — Hiring Agency](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2015--hiring-agency)
+- [2015 — IT Recruitment & International Hiring](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2015--it-recruitment--international-hiring)
 - [2013 — Pencil Test](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2013--pencil-test)
 - [2000 / 2015 — Software Development in Various Projects](https://github.com/bormaxi8080/bormaxi8080/blob/main/CHANGELOG.md#2000--2015--software-development-in-various-projects)
 
@@ -121,7 +125,7 @@ The control panel separates task scheduling from execution. PostgreSQL stores op
 
 Python · PostgreSQL · Browser automation
 
-[Read the case](https://bormaxi8080.github.io/bormaxi8080/#project/kameleo) · [Dashboard](https://github.com/bormaxi8080/bormaxi8080/blob/main/img/dashboard.jpg) · [Request a walkthrough](https://www.linkedin.com/in/osintech/)
+[Read the case](https://bormaxi8080.github.io/bormaxi8080/#project/kameleo) · [Dashboard](https://github.com/bormaxi8080/bormaxi8080/blob/main/img/dashboard.jpg) · [Request a walkthrough on LinkedIn](https://www.linkedin.com/in/osintech/)
 
 <a href="img/dashboard.jpg"><img src="img/dashboard.jpg" alt="Oriol v.2 / Kameleo · historical example" width="520"></a>
 
@@ -132,13 +136,12 @@ Python · PostgreSQL · Browser automation
 
 **Can a reviewer trace a model’s claims to exact passages in a document?**
 
-The private archive parser handled about 89 GB of material. A separate public fork documents a 250-PDF pilot. On 17 November 2026 all drafts passed automated checks. Human review was still pending for all 250 pages. In one response, 10 of 15 quotes did not match. The pipeline rejected it. A targeted prompt revision corrected that document without reprocessing the other 249.
+A public fork documents a 250-PDF pilot. On 17 November 2026 all drafts passed automated checks. Human review was still pending for all 250 pages. In one response, 10 of 15 quotes did not match. The pipeline rejected it. A targeted prompt revision corrected that document without reprocessing the other 249.
 
 Python · OCR · SQLite · LLMs
 
 [Read the case](https://bormaxi8080.github.io/bormaxi8080/#project/epstein) · [Pilot report](https://github.com/bormaxi8080/Epstein-doc-explorer/blob/main/docs/corpus-pilot-2026-11-17.md) · [Public fork](https://github.com/bormaxi8080/Epstein-doc-explorer)
 
-<a href="img/ea.png"><img src="img/ea.png" alt="Epstein Archive · historical example" width="520"></a>
 
 </details>
 
@@ -152,6 +155,7 @@ The atlas connects measurements to orbital calculations, research papers and com
 Python · Jupyter · JavaScript
 
 [Read the case](https://bormaxi8080.github.io/bormaxi8080/#project/ou) · [Open atlas](https://bormaxi8080.github.io/ouamuamua/#home) · [Lab](https://bormaxi8080.github.io/ouamuamua/#lab) · [GitHub](https://github.com/bormaxi8080/ouamuamua)
+
 
 </details>
 
@@ -196,6 +200,7 @@ Browser engines · Automation · Data quality
 
 [Read the case](https://bormaxi8080.github.io/bormaxi8080/#project/browsers) · [Catalogue](https://bormaxi8080.github.io/browsers-antidetect/#catalog) · [Field guide](https://github.com/bormaxi8080/browsers-antidetect)
 
+
 </details>
 
 <details>
@@ -208,6 +213,7 @@ One set of source records powers both a Markdown directory and a searchable cata
 Python · JavaScript · JSON
 
 [Read the case](https://bormaxi8080.github.io/bormaxi8080/#project/ats) · [Explore directory](https://bormaxi8080.github.io/awesome-ats/) · [Source records](https://github.com/bormaxi8080/awesome-ats/tree/main/data)
+
 
 </details>
 
@@ -272,23 +278,24 @@ Data modelling · OpenAPI · Python
 </details>
 
 <details>
-<summary><b>linkedin2.md</b> · Public code</summary>
+<summary><b>linkedin2md</b> · Public code</summary>
 
 **How can heterogeneous profile files stay searchable and portable?**
 
-The experimental linkedin2md workflow preserves portable records for search and reuse in Obsidian.
+Convert local JSON Resume files into Markdown profiles for offline use in Obsidian. Export PDF copies when needed.
 
 Markdown · JSON · Obsidian
 
 [Read the case](https://bormaxi8080.github.io/bormaxi8080/#project/linkedin) · [Workflow & examples](https://github.com/bormaxi8080/linkedin2md)
 
+
 </details>
 
 ## Background
 
-I have 20+ years of software engineering experience, including 5+ years focused on OSINT and investigative research. My work spans legacy software, recruitment databases, web automation and evidence-based research.
+I have 20+ years of software engineering experience, including 5+ years focused on OSINT and investigative research. My work spans legacy software, recruitment automation, web automation and evidence-based research.
 
-[Full background](https://bormaxi8080.github.io/bormaxi8080/#about) · [Early engineering and recruitment work](https://bormaxi8080.github.io/bormaxi8080/#history?period=2000) · [Pre-redesign profile](https://github.com/bormaxi8080/bormaxi8080/tree/profile-before-portfolio-2026-12-16)
+[Full background](https://bormaxi8080.github.io/bormaxi8080/#about) · [Early engineering and recruitment work](https://bormaxi8080.github.io/bormaxi8080/#history?period=2000)
 
 **Workflow** · source collection → parsing and extraction → normalization and enrichment → validation and deduplication → structured data → research and analysis.
 
@@ -329,7 +336,7 @@ My broader engineering background includes legacy systems, integrations, databas
 
 ## Professional principles
 
-I work openly under my real identity and support independent research, investigative journalism, human-rights work, and democratic civic initiatives.
+I support independent journalism, human rights and responsible research. I protect sources and check claims against the evidence.
 
 I oppose Russia’s war against Ukraine.
 
@@ -338,6 +345,8 @@ I oppose Russia’s war against Ukraine.
 How I verify findings, label paid placements and collaborations, protect sources and correct the record.
 
 ## Contact & support
+
+[Message me on LinkedIn](https://www.linkedin.com/in/osintech/) for work inquiries and corrections.
 
 [Upwork](https://www.upwork.com/freelancers/~0193a24bbe412ac7d0) · [Freelancer.com](https://www.freelancer.com/u/maximm46) · [Apify](https://apify.com/marshak) · [LinkedIn](https://www.linkedin.com/in/osintech/) · [Xing](https://www.xing.com/profile/Maxim_Marshak) · [Substack](https://osintech.substack.com/)
 

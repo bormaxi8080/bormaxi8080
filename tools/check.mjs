@@ -28,6 +28,7 @@ try{
  assert.equal(await tab.locator('.row').count(),1)
  await tab.click('.row')
  await tab.waitForSelector('.case')
+ await go('project/ufo')
  await tab.click('.shots button:first-child')
  await tab.waitForSelector('dialog[open]')
  await tab.keyboard.press('Escape')
@@ -40,7 +41,7 @@ try{
  await tab.waitForSelector('article.policy')
  assert.equal(await tab.textContent('.policy h1'),'OSINTech Editorial Policy')
  assert.equal(await tab.locator('.policy ol li').count(),6)
- assert.equal(await tab.locator('.policy a[href="mailto:'+profile.email+'"]').count(),1)
+ assert.equal(await tab.locator('.policy a[href="'+profile.contacts.LinkedIn+'"]').count(),1)
  assert.match(await tab.innerText('.policy'),/Unpaid collaboration/)
  await go('connections/oriol')
  await tab.waitForSelector('.linked')
@@ -66,7 +67,7 @@ try{
    if(width===390&&route==='home')await tab.screenshot({path:'.qa/phone.png'})
   }
  }
- for(const href of [...Object.values(profile.contacts),profile.support,'mailto:'+profile.email])assert(await tab.locator('footer a[href="'+href+'"]').count(),href)
+ for(const href of [...Object.values(profile.contacts),profile.support])assert(await tab.locator('footer a[href="'+href+'"]').count(),href)
  for(const file of images)assert(await tab.evaluate(async file=>{const img=new Image();img.src='img/'+file;await img.decode();return img.naturalWidth>0},file),file)
  assert.deepEqual(errors,[])
  console.log('All cases, history modes, navigation, contacts, images and responsive checks passed.')

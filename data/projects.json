@@ -62,7 +62,7 @@
         "https://github.com/bormaxi8080/bormaxi8080/blob/main/img/dashboard.jpg"
       ],
       [
-        "Request a walkthrough",
+        "Request a walkthrough on LinkedIn",
         "https://www.linkedin.com/in/osintech/"
       ]
     ],
@@ -96,7 +96,7 @@
     "type": "Documents",
     "status": "Case study",
     "short": "OCR and AI analysis of 250 pilot PDFs, with exact quotes checked against the text.",
-    "note": "The private archive parser handled about 89 GB of material. A separate public fork documents a 250-PDF pilot. On 17 November 2026 all drafts passed automated checks. Human review was still pending for all 250 pages. In one response, 10 of 15 quotes did not match. The pipeline rejected it. A targeted prompt revision corrected that document without reprocessing the other 249.",
+    "note": "A public fork documents a 250-PDF pilot. On 17 November 2026 all drafts passed automated checks. Human review was still pending for all 250 pages. In one response, 10 of 15 quotes did not match. The pipeline rejected it. A targeted prompt revision corrected that document without reprocessing the other 249.",
     "links": [
       [
         "Pilot report",
@@ -112,10 +112,7 @@
     "year": "2026",
     "stack": "Python · OCR · SQLite · LLMs",
     "role": "Private parser & ingestion fork",
-    "photos": [
-      "ea.png",
-      "ea2.png"
-    ],
+    "photos": [],
     "question": "Can a reviewer trace a model’s claims to exact passages in a document?",
     "featured": true,
     "skills": [
@@ -491,11 +488,11 @@
   },
   {
     "id": "linkedin",
-    "name": "linkedin2.md",
+    "name": "linkedin2md",
     "type": "Workflow",
     "status": "Public code",
     "short": "Convert heterogeneous profile files into structured Markdown and JSON.",
-    "note": "The experimental linkedin2md workflow preserves portable records for search and reuse in Obsidian.",
+    "note": "Convert local JSON Resume files into Markdown profiles for offline use in Obsidian. Export PDF copies when needed.",
     "links": [
       [
         "Workflow & examples",
@@ -509,9 +506,7 @@
     "year": "2022",
     "stack": "Markdown · JSON · Obsidian",
     "role": "Data conversion",
-    "photos": [
-      "linkedin2md.png"
-    ],
+    "photos": [],
     "question": "How can heterogeneous profile files stay searchable and portable?",
     "featured": false,
     "skills": [

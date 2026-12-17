@@ -10,7 +10,7 @@ const group=(content,cls='os-flex')=>`<div class="${cls}">${content}</div>`
 const title=s=>`<h2>${escapeHTML(s)}</h2>`
 const para=s=>`<p>${escapeHTML(s)}</p>`
 const lines=items=>items.map(x=>link(x[1],x[0]+' ↗')).join('')
-const contacts=link("https://github.com/bormaxi8080","GitHub ↗")+lines(Object.entries(p.contacts))+link('mailto:'+p.email,p.email)
+const contacts=link("https://github.com/bormaxi8080","GitHub ↗")+lines(Object.entries(p.contacts))
 const byType=p.types.map(t=>projects.filter(w=>w.category===t))
 const types=['high','cyan','orange','violet']
 const selected=projects.filter(w=>w.featured)
@@ -29,7 +29,7 @@ $('theme').onclick=()=>{
  try{localStorage.setItem('osintech-theme',t)}catch{}
 }
 $('intro').innerHTML=`<div class="os-over">${escapeHTML(p.role)} · OSINT</div><h1>${escapeHTML(p.name)}</h1><p class="os-lead">${escapeHTML(p.intro)}</p>`+
- group(link('mailto:'+p.email,'Get in touch ↗')+link('#about','Background →')+link('#support','Support'),'os-flex os-cta')
+ group(link(p.contacts.LinkedIn,'Contact on LinkedIn ↗')+link('#about','Background →')+link('#support','Support'),'os-flex os-cta')
 $('foot').innerHTML=`<div class="os-support" id="support"><div><strong>Support OSINTech</strong><span class="os-fine">Help keep the public archives and weekly digest up to date.</span></div>${link(p.support,'Buy me a coffee ↗','')}</div>`+group(link('#editorial-policy','Editorial policy')+contacts,'os-flex foot')
 $('span').textContent=events.length+' entries · '+periods[0].start+'–'+periods.at(-1).end
 $('os-number').textContent=projects.length
