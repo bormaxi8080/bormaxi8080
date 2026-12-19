@@ -7,6 +7,10 @@ A chronological archive of selected projects, research activities, experiments, 
 
 - Sync portfolio theme and test project rows across phone and tablet widths.
 
+## Portfolio site 1.2.0 — 2026-12-19
+
+- Add a searchable Russian project index with approved localized covers and preserve the public PDF boundary.
+
 ---
 
 ## 2026

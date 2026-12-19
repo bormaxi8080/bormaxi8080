@@ -9,6 +9,14 @@
   "assets/favicon.png": "d9bcf6dc30d2c27196a09f0193058d13457fe20146e275486703453d7f86becd",
   "assets/mark-on-dark.svg": "00f8ec3543e77d682e1f9bd13b195be466f3c806480d2532087b0df6b29ab2dd",
   "assets/mark-on-light.svg": "eb62a85ce32e4f4151ab4197db1db9a906e59e9fb565c699d024f779ae207f65",
+  "assets/portfolio-ru/dataset.png": "d94554c0df9ed716249b0724fbb795305bf940feef8f49dcdb26febd79ee3c9f",
+  "assets/portfolio-ru/documents.png": "99c86b7a17d5f52330b4f521bc41805f4c8df28a875e78a0ad18bd9b06e2f4e5",
+  "assets/portfolio-ru/kameleo.png": "d5ce87dc97d6aaad99a16c0ae53ca348f87a5dbd2d92f5cd9adc0c2d0dc897b1",
+  "assets/portfolio-ru/oriol.png": "5947b0bc465917febd7cdd89d9307070b01c9867efaf9c69b07eb877f316cd1b",
+  "assets/portfolio-ru/oumuamua.png": "2774a6ba91f04987813e3a9febe09514b98fae5d68507fcd34a0a14ced21ac77",
+  "assets/portfolio-ru/sco.png": "83c4f685662e63fa97f69466444bf047a5dba958536ab3ae94e188c1e02063db",
+  "assets/portfolio-ru/timeline.png": "d200a061a215aa9e589a18e2cd619f2ac8433b38f1596199057a6b26d462b637",
+  "assets/portfolio-ru/uap.png": "e99b612ee787acdaf44d88faa6ae78d46e4389e15bd0fc17131c92192b88d689",
   "assets/portfolio/ats.png": "aa4c724dded6dbdff03e42fe7ed539d03e975677b66e2782ce41f619c2f8eb5e",
   "assets/portfolio/browsers.png": "9114cfc5d4bad5e3171c7155d2ad4598ea76fe6fe62c3cdd305e3bd36f51a8fa",
   "assets/portfolio/dataset.png": "747eeeb04e00a2a946e3dbf936eb4ddc0aa8223dc0eb188337c335b843764acb",
@@ -115,6 +123,6 @@
   "img/uap_colorado.png": "77aae53de1affd82dd3ab83be5d943a35191bd8280cc10f2edee4ed437ba790e",
   "img/uap_colorado_350w.png": "6144ccb2c00244f71d7ae9d37f0836abd20ac3f6083382a170216adc09ce59fd",
   "output/pdf/Maxim-Marshak-Portfolio.pdf": "b8c5afd43e7018f64e8f797892cb7964752a54940a0ebf59fd382a95a6c52077",
-  "package-lock.json": "400c1f723d881aef4c2644fcd8f6517c8c6730b5d3c57680f969a0e5a65cd4dd",
-  "package.json": "4d2c17f8fde59659dd80d7a86420aeff708e4922da0d63655f1de7f173f7ad38"
+  "package-lock.json": "dc22771947b8cccc2f97e99f656057f66e06b38be2658d9174e11a9f75a92147",
+  "package.json": "56d06b14f33cb509d1efa6437375f072a96fa452083543fe419644061127a23a"
 }

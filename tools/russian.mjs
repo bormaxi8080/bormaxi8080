@@ -1,0 +1,36 @@
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+import {projects, site} from './model.mjs'
+const copy=JSON.parse(fs.readFileSync('data/projects.ru.json','utf8'))
+assert.deepEqual(Object.keys(copy).sort(),projects.map(p=>p.id).sort())
+const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const cards=projects.map(p=>{
+  const ru='assets/portfolio-ru/'+p.cover+'.png'
+  const image=fs.existsSync(ru)?ru:'assets/portfolio/'+p.cover+'.png'
+  assert(fs.existsSync(image))
+  return `<a class="row" href="./#project/${p.id}"><img alt="" loading="lazy" src="${image}"><div><strong>${escape(p.name)}</strong><span class="os-fine">${escape(copy[p.id])}</span></div><small class="os-access">EN ↗</small></a>`
+})
+fs.writeFileSync('_site/ru.html',`<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:image" content="${site}assets/cover.png">
+<title>Максим Маршак · Проекты OSINTech</title><link rel="stylesheet" href="style.css">
+<div id="os-workbench" data-tone="Dark"><div class="inner">
+<header class="os-head"><a class="os-brand" href="./">OSINTech / English</a><a href="./#history">Хронология (EN) ↗</a></header>
+<main class="os-main"><h1>Максим Маршак</h1>
+<p>Сбор и анализ данных, автоматизация и исследования по открытым источникам. Полные описания проектов доступны на английском.</p>
+<label class="os-query">Поиск по проектам<input type="search" id="query"></label>
+<h2 id="count" aria-live="polite">Проекты · ${cards.length}</h2>
+<div class="rows">${cards.join('')}</div></main></div></div>
+<script>
+document.querySelector('#query').oninput=e=>{
+ let n=0
+ for(const row of document.querySelectorAll('.row')){
+  const match=row.textContent.toLowerCase().includes(e.target.value.trim().toLowerCase())
+  row.style.display=match?'':'none'
+  if(match)n++
+ }
+ document.querySelector('#count').textContent=n?'Проекты · '+n:'Проекты не найдены'
+}
+</script></html>`)
+const readme='# Максим Маршак · OSINTech\n\n[Портфолио]('+site+'ru.html) · [English](README.md)\n\nИсследования по открытым источникам, автоматизация браузеров и анализ данных. Подробные описания на английском.\n\n'+projects.map(p=>'### ['+p.name+']('+site+'#project/'+p.id+')\n\n'+copy[p.id]).join('\n\n')+'\n'
+fs.writeFileSync('README.ru.md',readme)

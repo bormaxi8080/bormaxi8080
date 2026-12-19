@@ -5,7 +5,7 @@
 
 I build systems that collect data from complex websites, turn documents into searchable records and check AI findings against the original sources.
 
-**[Explore my portfolio](https://bormaxi8080.github.io/bormaxi8080/)** · [Project History](#project-history) · [Download PDF](https://github.com/bormaxi8080/bormaxi8080/raw/main/output/pdf/Maxim-Marshak-Portfolio.pdf) · [About](#background) · [Editorial policy](EDITORIAL_POLICY.md) · [Licensing policy](LICENSING.md) · [Portfolio rights](RIGHTS.md) · [Contact](#contact--support)
+**[Explore my portfolio](https://bormaxi8080.github.io/bormaxi8080/)** · [Русский](README.ru.md) · [Project History](#project-history) · [Download PDF](https://github.com/bormaxi8080/bormaxi8080/raw/main/output/pdf/Maxim-Marshak-Portfolio.pdf) · [About](#background) · [Editorial policy](EDITORIAL_POLICY.md) · [Licensing policy](LICENSING.md) · [Portfolio rights](RIGHTS.md) · [Contact](#contact--support)
 
 [Upwork](https://www.upwork.com/freelancers/~0193a24bbe412ac7d0) · [Freelancer.com](https://www.freelancer.com/u/maximm46) · [Apify](https://apify.com/marshak) · [LinkedIn](https://www.linkedin.com/in/osintech/) · [Xing](https://www.xing.com/profile/Maxim_Marshak) · [Substack](https://osintech.substack.com/)
 

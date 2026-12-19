@@ -36,7 +36,8 @@ jobs:
           name: documents
           path: |
             README.md
-            output/pdf/
+            output/pdf/Maxim-Marshak-Portfolio.pdf
+            output/pdf/inputs.sha256
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
