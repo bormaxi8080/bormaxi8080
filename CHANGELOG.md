@@ -11,6 +11,8 @@ A chronological archive of selected projects, research activities, experiments, 
 
 Project titles now sit beside their thumbnails on phones. On the narrowest screens, descriptions use the full row below the thumbnail. Hovering over a list entry underlines only the project title.
 
+Version 1.0.2 updates the rights inventory for the two package manifests. Dependencies and license notices are unchanged.
+
 ### 18 Dec 2026 — Editorial principles
 
 Clarified how I choose assignments, protect sources and assess evidence across my portfolio and newsletter.
