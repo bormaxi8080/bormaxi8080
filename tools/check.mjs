@@ -60,9 +60,31 @@ try{
  await tab.setViewportSize({width:1050,height:800})
  await tab.locator('.tile img').evaluateAll(list=>Promise.all(list.map(im=>{im.loading='eager';return im.decode()})))
  await tab.screenshot({path:'.qa/cards.png',fullPage:true})
+ // A narrow left column can swallow the copy without overflowing the page.
+ await go('projects')
+ for(const width of [320,355,356,390,610,611,740,741,1130]){
+  await tab.setViewportSize({width,height:860})
+  const rows=await tab.locator('.row').evaluateAll(items=>items.map(row=>{
+   const rect=selector=>row.querySelector(selector).getBoundingClientRect()
+   const box=row.getBoundingClientRect()
+   const img=rect('img'), title=rect('strong'), copy=rect('.os-fine'), status=rect('.os-access')
+   const size=document.querySelector('#os-workbench').clientWidth
+   const aligned=title.left>=img.right && status.left>=img.right
+   const fits=size<=355
+    ? copy.width>=box.width-1 && copy.top>=Math.max(img.bottom,status.bottom)-1
+    : copy.left>=img.right && (size>740 || (copy.right>=box.right-1 && status.top>=copy.bottom-1))
+   return {name:row.textContent,ok:aligned && fits && row.scrollWidth<=row.clientWidth+1}
+  }))
+  assert.equal(rows.length,projects.length)
+  for(const row of rows)assert(row.ok,width+'px: '+row.name)
+ }
+ await tab.setViewportSize({width:390,height:860})
+ await tab.hover('.row:first-child')
+ assert.equal(await tab.locator('.row:first-child strong').evaluate(el=>getComputedStyle(el).textDecorationLine),'underline')
+ assert.equal(await tab.locator('.row:first-child').evaluate(el=>getComputedStyle(el).textDecorationLine),'none')
  for(const width of [320,390,768,1130]){
   await tab.setViewportSize({width,height:860})
-  for(const route of ['home','projects','history','history?view=gallery','connections/theoa','project/sco','about','editorial-policy']){
+  for(const route of ['home','projects','projects?view=grid','history','history?view=index','history?view=gallery','connections/theoa','project/sco','about','editorial-policy']){
    await go(route);await fit()
    if(width===390&&route==='home')await tab.screenshot({path:'.qa/phone.png'})
   }
