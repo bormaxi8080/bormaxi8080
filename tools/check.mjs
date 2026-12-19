@@ -62,7 +62,7 @@ try{
  await tab.screenshot({path:'.qa/cards.png',fullPage:true})
  // A narrow left column can swallow the copy without overflowing the page.
  await go('projects')
- for(const width of [320,355,356,390,610,611,740,741,1130]){
+ for(const width of [320,355,356,360,375,390,414,430,610,611,740,741,768,1024,1130,1440]){
   await tab.setViewportSize({width,height:860})
   const rows=await tab.locator('.row').evaluateAll(items=>items.map(row=>{
    const rect=selector=>row.querySelector(selector).getBoundingClientRect()

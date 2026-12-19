@@ -240,3 +240,21 @@ body{margin:0;background:var(--bg,#101719)}
 #os-workbench .policy strong{color:var(--fg)}
 #os-workbench .policy h2{line-height:1.3;margin-top:1.4em}
 #os-workbench .policy .os-flex{border-top:1px solid var(--rule);padding-top:20px}
+/* OSINTech begin */
+:root {
+  --os-graphite: #101719;
+  --os-paper: #F0F5F3;
+  --os-lime: #C1F583;
+  --os-forest: #236543;
+  --os-ink: #142C2A;
+  --os-surface: #172124;
+  --os-caption: #B6C8C8;
+  --os-archive: #82CDFF;
+  --os-workspace: #FFBF82;
+  --os-radius: 8px;
+  --os-touch: 44px;
+}
+#os-workbench{--high:light-dark(var(--os-forest),var(--os-lime));--bg:light-dark(#f6faf8,var(--os-graphite));--fg:light-dark(var(--os-ink),var(--os-paper))}
+:where(a,button,input,select):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* OSINTech end */

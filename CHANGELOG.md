@@ -3,6 +3,10 @@
 A chronological archive of selected projects, research activities, experiments, tools, and technical work featured in the [OSINTech GitHub profile](README.md). Historical entries retain their original dates; later status updates distinguish current scope, availability, and maturity from earlier concepts.
 
 
+## Portfolio site 1.1.0 — 2026-12-19
+
+- Sync portfolio theme and test project rows across phone and tablet widths.
+
 ---
 
 ## 2026
