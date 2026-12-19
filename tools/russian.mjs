@@ -5,8 +5,7 @@ const copy=JSON.parse(fs.readFileSync('data/projects.ru.json','utf8'))
 assert.deepEqual(Object.keys(copy).sort(),projects.map(p=>p.id).sort())
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const cards=projects.map(p=>{
-  const ru='assets/portfolio-ru/'+p.cover+'.png'
-  const image=fs.existsSync(ru)?ru:'assets/portfolio/'+p.cover+'.png'
+  const image='assets/portfolio-ru/'+p.cover+'.png'
   assert(fs.existsSync(image))
   return `<a class="row" href="./#project/${p.id}"><img alt="" loading="lazy" src="${image}"><div><strong>${escape(p.name)}</strong><span class="os-fine">${escape(copy[p.id])}</span></div><small class="os-access">EN ↗</small></a>`
 })
