@@ -1,5 +1,7 @@
 # Максим Маршак · OSINTech
 
+[![Buy Me a Coffee](assets/buy-me-a-coffee.svg)](https://buymeacoffee.com/osintech)
+
 [Портфолио](https://bormaxi8080.github.io/bormaxi8080/ru.html) · [English](README.md)
 
 Исследования по открытым источникам, автоматизация браузеров и анализ данных. Подробные описания на английском.

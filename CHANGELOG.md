@@ -3,6 +3,10 @@
 A chronological archive of selected projects, research activities, experiments, tools, and technical work featured in the [OSINTech GitHub profile](README.md). Historical entries retain their original dates; later status updates distinguish current scope, availability, and maturity from earlier concepts.
 
 
+## Portfolio site 1.3.1 — 2026-12-21
+
+- Add the local OSINTech Yellow badge to both portfolio languages and profile READMEs. Verify the generated pages in CI.
+
 ## Portfolio site 1.3.0 — 2026-12-19
 
 - Publish the approved covers from OSINTech 1.15.0. Require both languages for all 13 projects.

@@ -2,6 +2,7 @@
   "LICENSE": "6627671dd0e6a6d0c67551a9cb81854cb74f43ce4d20715350ef2ac502ef223c",
   "LICENSING.md": "b6db1ccc5ae1e10e3469089ad633d56941bfd2e718ccff3415778d11489c8e63",
   "RIGHTS.md": "7bd11b517a524255f4def3fa98ea2083805f2d9ab964e4a59913a2dfabc8c8b9",
+  "assets/buy-me-a-coffee.svg": "f0f3759c11cd61db60f44665f8afcf3e5d84f1c879265a5dfe104c30917b6183",
   "assets/buymeacoffee/OSINTech-Cover.png": "1b70c8c2d12837864a957de5e6500f016491729f862f744b57472053bb7b545e",
   "assets/buymeacoffee/OSINTech-Dataset.png": "a508f249fbe4683129316edfb5206e762bf20d17374de7e24c68b96b5c92931d",
   "assets/buymeacoffee/OSINTech-Supporter.png": "5ffe2dc03d4a05008cbf21648e36fb2eb13326c95343ed7034e5a7749c4466c2",
@@ -127,7 +128,7 @@
   "img/uap_3.png": "92921dd6c2ed3639e810d74b84cea9817ee478c9c7b337c211b84eb6799bdbcb",
   "img/uap_colorado.png": "77aae53de1affd82dd3ab83be5d943a35191bd8280cc10f2edee4ed437ba790e",
   "img/uap_colorado_350w.png": "6144ccb2c00244f71d7ae9d37f0836abd20ac3f6083382a170216adc09ce59fd",
-  "output/pdf/Maxim-Marshak-Portfolio.pdf": "b8c5afd43e7018f64e8f797892cb7964752a54940a0ebf59fd382a95a6c52077",
-  "package-lock.json": "e95084ac625a738852f8e7f70022c0cc40047e2f2120d3f7c45e794b405d4c01",
-  "package.json": "235fcfde6479aaaa56231e3a967563548fa0c1ad54fab405c2ba3db1a0d065c8"
+  "output/pdf/Maxim-Marshak-Portfolio.pdf": "9b6bc044c4bc3f19f2bcda71cf66ea8cc0991f433063871a9e52825274e91ea6",
+  "package-lock.json": "2f76cb80a767451efb7990268d9593c90b868c44c40cc605e3c2a62b42ddbd0e",
+  "package.json": "9a88c5688ed0db0efdaa73eb26f87624b7e07cf8e9c439d47bd255984d87b224"
 }

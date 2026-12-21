@@ -14,7 +14,7 @@ fs.writeFileSync('_site/ru.html',`<!doctype html><html lang="ru"><meta charset="
 <meta property="og:image" content="${site}assets/cover.png">
 <title>Максим Маршак · Проекты OSINTech</title><link rel="stylesheet" href="style.css">
 <div id="os-workbench" data-tone="Dark"><div class="inner">
-<header class="os-head"><a class="os-brand" href="./">OSINTech / English</a><a href="./#history">Хронология (EN) ↗</a></header>
+<header class="os-head"><a class="os-brand" href="./">OSINTech / English</a><a href="./#history">Хронология (EN) ↗</a><a class="os-coffee" href="https://buymeacoffee.com/osintech" target="_blank" rel="noopener noreferrer"><img src="assets/buy-me-a-coffee.svg" width="200" height="48" alt="Buy Me a Coffee"></a></header>
 <main class="os-main"><h1>Максим Маршак</h1>
 <p>Сбор и анализ данных, автоматизация и исследования по открытым источникам. Полные описания проектов доступны на английском.</p>
 <label class="os-query">Поиск по проектам<input type="search" id="query"></label>
@@ -31,5 +31,5 @@ document.querySelector('#query').oninput=e=>{
  document.querySelector('#count').textContent=n?'Проекты · '+n:'Проекты не найдены'
 }
 </script></html>`)
-const readme='# Максим Маршак · OSINTech\n\n[Портфолио]('+site+'ru.html) · [English](README.md)\n\nИсследования по открытым источникам, автоматизация браузеров и анализ данных. Подробные описания на английском.\n\n'+projects.map(p=>'### ['+p.name+']('+site+'#project/'+p.id+')\n\n'+copy[p.id]).join('\n\n')+'\n'
+const readme='# Максим Маршак · OSINTech\n\n[![Buy Me a Coffee](assets/buy-me-a-coffee.svg)](https://buymeacoffee.com/osintech)\n\n[Портфолио]('+site+'ru.html) · [English](README.md)\n\nИсследования по открытым источникам, автоматизация браузеров и анализ данных. Подробные описания на английском.\n\n'+projects.map(p=>'### ['+p.name+']('+site+'#project/'+p.id+')\n\n'+copy[p.id]).join('\n\n')+'\n'
 fs.writeFileSync('README.ru.md',readme)

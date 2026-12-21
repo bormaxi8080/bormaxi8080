@@ -30,7 +30,7 @@ $('theme').onclick=()=>{
 }
 $('intro').innerHTML=`<div class="os-over">${escapeHTML(p.role)} · OSINT</div><h1>${escapeHTML(p.name)}</h1><p class="os-lead">${escapeHTML(p.intro)}</p>`+
  group(link(p.contacts.LinkedIn,'Contact on LinkedIn ↗')+link('#about','Background →')+link('#support','Support'),'os-flex os-cta')
-$('foot').innerHTML=`<div class="os-support" id="support"><div><strong>Support OSINTech</strong><span class="os-fine">Help keep the public archives and weekly digest up to date.</span></div>${link(p.support,'Buy me a coffee ↗','')}</div>`+group(link('#editorial-policy','Editorial policy')+contacts,'os-flex foot')
+$('foot').innerHTML=`<div class="os-support" id="support"><div><strong>Support OSINTech</strong><span class="os-fine">Help keep the public archives and weekly digest up to date.</span></div><a class="os-coffee" href="${p.support}" target="_blank" rel="noopener noreferrer"><img src="assets/buy-me-a-coffee.svg" width="200" height="48" alt="Buy Me a Coffee"></a></div>`+group(link('#editorial-policy','Editorial policy')+contacts,'os-flex foot')
 $('span').textContent=events.length+' entries · '+periods[0].start+'–'+periods.at(-1).end
 $('os-number').textContent=projects.length
 document.querySelector('[data-home]').onclick=()=>location.hash='projects'
