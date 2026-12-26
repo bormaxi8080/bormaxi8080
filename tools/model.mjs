@@ -4,7 +4,7 @@ const read = name => JSON.parse(fs.readFileSync('data/'+name+'.json','utf8'))
 export const profile = read('profile'), projects = read('projects')
 const baseline = read('baseline'), links = read('history-links')
 export const repo='https://github.com/bormaxi8080/bormaxi8080'
-export const site='https://bormaxi8080.github.io/bormaxi8080/'
+export const site='https://osintech.dev/'
 export const pdf='Maxim-Marshak-Portfolio.pdf'
 const archive=fs.readFileSync('CHANGELOG.md','utf8')
 const slug = text => text.toLowerCase().replace(/[^\p{L}\p{N} _-]/gu,'').replaceAll(' ','-')
