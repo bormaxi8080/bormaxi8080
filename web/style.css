@@ -189,8 +189,8 @@ body{margin:0;background:var(--bg,#101719)}
 #os-workbench .os-tabs button{font-size:19px}
 #os-workbench .os-brand img{width:32px}
 #os-workbench h2:focus{outline:none}
-#os-workbench .skip{position:absolute;left:-10000px}
-#os-workbench .skip:focus{left:20px;top:10px;background:var(--bg);z-index:4}
+body > .skip{position:absolute;left:-10000px}
+body > .skip:focus{left:20px;top:10px;background:#101719;color:#c1f583;z-index:4}
 @container(max-width:740px){
 #os-workbench .os-hero{padding-block:20px}
 #os-workbench .case{grid-template-columns:1fr;gap:18px}
@@ -262,3 +262,56 @@ a.os-coffee:focus-visible { outline:3px solid currentColor; outline-offset:3px }
 :where(a,button,input,select):focus-visible{outline:3px solid currentColor;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* OSINTech end */
+
+/* OSINTech project navigation. Kept local for offline readers. */
+.os-network[role] {
+  display:flex; align-items:center; justify-content:center; flex-wrap:wrap;
+  background:#0a1113; color:#d4e1df; border-bottom:1px solid #2a3b3e;
+  gap:0 clamp(4px,2vw,30px); padding:0 8px;
+  font:550 13px/1.25 system-ui,sans-serif; letter-spacing:normal;
+}
+.os-network[role] a {
+  display:inline-flex; align-items:center; justify-content:center; min-height:40px;
+  color:inherit; font:inherit; text-decoration:none; padding:0 5px; white-space:nowrap;
+}
+.os-network[role] a:first-child {font-weight:800;letter-spacing:-.04em}
+.os-network[role] a[aria-current] {color:#c1ff76;box-shadow:inset 0 -2px currentColor}
+.os-network[role] a:hover {color:#c1ff76}
+.os-network[role] a:focus-visible {outline:2px solid #c1ff76; outline-offset:-2px}
+@media(max-width:700px) {
+  .os-network[role] {font-size:12px;gap:0 4px;padding:0 3px}
+  .os-network[role] a {min-height:36px;padding:0 4px}
+}
+@media print { .os-network[role] {display:none} }
+
+#os-workbench #hub {margin:0 0 30px;border-top:1px solid var(--rule)}
+#os-workbench .hub-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#os-workbench .hub-card {position:relative;display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:18px}
+#os-workbench .hub-card svg {color:var(--high)}
+#os-workbench .hub-card:nth-child(3n+2) svg {color:var(--cyan)}
+#os-workbench .hub-card:nth-child(3n) svg {color:var(--orange)}
+#os-workbench #hub h3 {margin:0;font-size:18px;letter-spacing:-.035em;line-height:1.3;grid-column:1/-1}
+#os-workbench .hub-card h3 a:after {content:"";position:absolute;inset:0;border-radius:12px}
+#os-workbench .hub-card:has(h3 a:is(:hover,:focus-visible)) {border-color:var(--high)}
+#os-workbench .hub-card .source {position:relative;grid-area:1/2;color:var(--soft);font:12px var(--mono);padding:7px 0}
+#os-workbench .hub-card .source:hover {color:var(--high)}
+#os-workbench .hub-card p {color:var(--soft);grid-column:1/-1;align-self:start;font-size:14px;line-height:1.45}
+#os-workbench .streams section {padding:14px 0;border-top:2px solid var(--rule)}
+#os-workbench .update {display:block;padding:10px 0;line-height:1.4}
+#os-workbench .update + .update {border-top:1px solid var(--rule)}
+#os-workbench .update time {display:block;color:var(--dim);font:11px var(--mono);margin-bottom:4px}
+@container(max-width:850px){#os-workbench .hub-grid:not(.streams){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container(max-width:600px){
+ #os-workbench #hub .hub-grid {grid-template-columns:1fr;gap:9px}
+ #os-workbench .hub-card {padding:14px;gap:6px}
+ #os-workbench .hub-card h3 {font-size:17px}
+ #os-workbench .streams section {padding:9px 0}
+}
+@container(max-width:620px) {
+ #os-workbench .os-head:has(.os-tabs) {padding-block:6px;gap:2px}
+ #os-workbench .os-head .os-tabs {order:3;display:flex;width:100%;justify-content:center;gap:0 14px}
+ #os-workbench .os-head .os-tabs :is(a,button) {position:static;display:inline-flex;min-height:36px}
+ #os-workbench .os-head .os-coffee img {width:134px}
+ #os-workbench .os-head .os-brand {font-size:17px}
+ #os-workbench .os-head .os-brand :is(span,b){display:none}
+}

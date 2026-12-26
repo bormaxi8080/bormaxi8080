@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import {hub} from './hub.mjs'
 import assert from 'node:assert/strict'
 import {projects, site} from './model.mjs'
 const copy=JSON.parse(fs.readFileSync('data/projects.ru.json','utf8'))
@@ -13,10 +14,21 @@ fs.writeFileSync('_site/ru.html',`<!doctype html><html lang="ru"><meta charset="
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:image" content="${site}assets/cover.png">
 <title>Максим Маршак · Проекты OSINTech</title><link rel="stylesheet" href="style.css">
+<div class="os-network" role="navigation" aria-label="OSINTech">
+  <a href="https://osintech.dev/" aria-current="true">OSINTech</a>
+  <a href="https://timeline.osintech.dev/">Timeline</a>
+  <a href="https://oumuamua.osintech.dev/">ʻOumuamua</a>
+  <a href="https://ufo.osintech.dev/">UFO Archive</a>
+  <a href="https://browsers.osintech.dev/">Browsers</a>
+  <a href="https://ats.osintech.dev/">ATS</a>
+  <a href="https://fbclid.osintech.dev/">FBCLID</a>
+</div>
 <div id="os-workbench" data-tone="Dark"><div class="inner">
 <header class="os-head"><a class="os-brand" href="./">OSINTech / English</a><a href="./#history">Хронология (EN) ↗</a><a class="os-coffee" href="https://buymeacoffee.com/osintech" target="_blank" rel="noopener noreferrer"><img src="assets/buy-me-a-coffee.svg" width="200" height="48" alt="Buy Me a Coffee"></a></header>
-<main class="os-main"><h1>Максим Маршак</h1>
+<main class="os-main"><div class="os-over">Максим Маршак · Data & AI Engineer</div><h1>OSINTech</h1>
 <p>Сбор и анализ данных, автоматизация и исследования по открытым источникам. Полные описания проектов доступны на английском.</p>
+<p class="os-cta"><a class="os-go" href="Maxim-Marshak-Portfolio.pdf">Портфолио в PDF ↓</a> · <a href="./#about">Об авторе (EN) →</a></p>
+${hub(true)}
 <label class="os-query">Поиск по проектам<input type="search" id="query"></label>
 <h2 id="count" aria-live="polite">Проекты · ${cards.length}</h2>
 <div class="rows">${cards.join('')}</div></main></div></div>

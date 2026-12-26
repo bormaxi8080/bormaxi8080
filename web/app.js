@@ -28,7 +28,7 @@ $('theme').onclick=()=>{
  palette(t)
  try{localStorage.setItem('osintech-theme',t)}catch{}
 }
-$('intro').innerHTML=`<div class="os-over">${escapeHTML(p.role)} · OSINT</div><h1>${escapeHTML(p.name)}</h1><p class="os-lead">${escapeHTML(p.intro)}</p>`+
+const portfolioIntro=`<div class="os-over">${escapeHTML(p.role)} · OSINT</div><h1>${escapeHTML(p.name)}</h1><p class="os-lead">${escapeHTML(p.intro)}</p>`+
  group(link(p.contacts.LinkedIn,'Contact on LinkedIn ↗')+link('#about','Background →')+link('#support','Support'),'os-flex os-cta')
 $('foot').innerHTML=`<div class="os-support" id="support"><div><strong>Support OSINTech</strong><span class="os-fine">Help keep the public archives and weekly digest up to date.</span></div><a class="os-coffee" href="${p.support}" target="_blank" rel="noopener noreferrer"><img src="assets/buy-me-a-coffee.svg" width="200" height="48" alt="Buy Me a Coffee"></a></div>`+group(link('#editorial-policy','Editorial policy')+contacts,'os-flex foot')
 $('span').textContent=events.length+' entries · '+periods[0].start+'–'+periods.at(-1).end
@@ -145,8 +145,14 @@ function render(){
  if(!['projects','project','history','about','connections','editorial-policy'].includes(page))page='home'
  params=new URLSearchParams(qs)
  const hist=page==='history', home=page==='home', item=project(key)
- document.title=(item?.name||({home:p.name,history:'Project History',connections:'Connections','editorial-policy':'Editorial policy',about:'About '+p.name}[page]||'Projects'))+' · OSINTech'
+ document.title=(item?.name||({home:'Research & tools by '+p.name,history:'Project History',connections:'Connections','editorial-policy':'Editorial policy',about:'About '+p.name}[page]||'Projects'))+' · OSINTech'
  $('hero').hidden=!(home||page==='projects')
+ $('hub').hidden=!home
+ $('intro').innerHTML=home?
+  '<div class="os-over">Independent research · Open source</div><h1>OSINTech</h1>'+
+  '<p class="os-lead">Explore public records, compare research tools and follow the evidence behind investigations by Maxim Marshak.</p>'+
+  group(link('#about','About Maxim →')+link(p.contacts.LinkedIn,'Contact ↗')+link(p.contacts.Substack,'Substack ↗'),'os-flex os-cta')
+  :portfolioIntro
  $('years').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(hist&&params.get('period')===String(periods[i].start))))
  $('kinds').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(params.get('category')===String(i))))
  document.querySelectorAll('.os-tabs a').forEach(a=>a.classList.toggle('active',a.hash==='#'+(page==='project'||home?'projects':page)))

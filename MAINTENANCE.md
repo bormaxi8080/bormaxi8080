@@ -10,7 +10,7 @@ Edit the sources below. A push to main runs the checks, publishes GitHub Pages a
 
 ## Editorial policy
 
-Edit [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md) once. The build renders the same Markdown at [#editorial-policy](https://bormaxi8080.github.io/bormaxi8080/#editorial-policy). Keep the route and filename stable for Timeline and newsletter links. Date material revisions.
+Edit [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md) once. The build renders the same Markdown at [#editorial-policy](https://osintech.dev/#editorial-policy). Keep the route and filename stable for Timeline and newsletter links. Date material revisions.
 
 ## Local checks
 

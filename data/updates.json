@@ -1,0 +1,53 @@
+{
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "title": "OSINTech Timeline #194 · Merry Crimes",
+      "url": "https://timeline.osintech.dev/issues/194/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "OSINTech Timeline #193 · Papers",
+      "url": "https://timeline.osintech.dev/issues/193/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "OSINTech Timeline #192 · The Warning",
+      "url": "https://timeline.osintech.dev/issues/192/"
+    }
+  ],
+  "posts": [
+    {
+      "date": "2026-12-24",
+      "title": "OSINTech Christmas Special: Silent Night. Open Sources",
+      "url": "https://osintech.substack.com/p/osintech-christmas-special-silent"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "OSINTech's Timeline (194) - 24.12.2026",
+      "url": "https://osintech.substack.com/p/osintechs-timeline-194-24122026"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "OSINT Anatomy / Did anyone see the “Doomsday Radio” forecast before the broadcast?",
+      "url": "https://osintech.substack.com/p/osint-anatomy-did-anyone-see-the"
+    }
+  ],
+  "releases": [
+    {
+      "date": "2026-12-26",
+      "title": "fbclid-decoder · v2.44.1",
+      "url": "https://github.com/bormaxi8080/fbclid-decoder/releases/tag/v2.44.1"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "fbclid-decoder · v2.44.0",
+      "url": "https://github.com/bormaxi8080/fbclid-decoder/releases/tag/v2.44.0"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "fbclid-decoder · v2.43.0",
+      "url": "https://github.com/bormaxi8080/fbclid-decoder/releases/tag/v2.43.0"
+    }
+  ]
+}

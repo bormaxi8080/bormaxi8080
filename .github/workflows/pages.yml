@@ -4,6 +4,8 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: '27 6 * * *'
 permissions:
   contents: read
 concurrency:
@@ -23,6 +25,9 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: node tools/readme.mjs
       - run: node tools/stamp.mjs --check || npm run pdf
+      - name: Refresh public releases and publications
+        if: github.event_name != 'pull_request'
+        run: python3 tools/updates.py
       - run: npm test
       - uses: actions/setup-python@v5
         with:
