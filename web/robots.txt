@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osintech.dev/sitemap.xml

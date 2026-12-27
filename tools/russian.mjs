@@ -13,7 +13,28 @@ const cards=projects.map(p=>{
 fs.writeFileSync('_site/ru.html',`<!doctype html><html lang="ru"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:image" content="${site}assets/cover.png">
-<title>Максим Маршак · Проекты OSINTech</title><link rel="stylesheet" href="style.css">
+<title>Максим Маршак · Проекты OSINTech</title>
+<meta name="description" content="Проекты Максима Маршака, исследования OSINT, публикации и инструменты анализа данных.">
+<link rel="canonical" href="https://osintech.dev/ru.html">
+<link rel="alternate" hreflang="en" href="https://osintech.dev/">
+<link rel="alternate" hreflang="ru" href="https://osintech.dev/ru.html">
+<meta property="og:site_name" content="OSINTech">
+<meta property="og:title" content="Максим Маршак · Проекты OSINTech">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://osintech.dev/ru.html">
+<meta property="og:description" content="Проекты Максима Маршака, исследования OSINT, публикации и инструменты анализа данных.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "OSINTech", "url": "https://osintech.dev/ru.html", "inLanguage": "ru", "description": "Проекты Максима Маршака, исследования OSINT, публикации и инструменты анализа данных."}</script>
+<script>
+if (location.origin === 'https://osintech.dev') {
+  const beacon = document.createElement('script');
+  beacon.type = 'module';
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.dataset.cfBeacon = '{"token":"c270036584c448e7b79a396740996683"}';
+  beacon.referrerPolicy = 'no-referrer';
+  document.head.append(beacon);
+}
+</script><link rel="stylesheet" href="style.css">
 <div class="os-network" role="navigation" aria-label="OSINTech">
   <a href="https://osintech.dev/" aria-current="true">OSINTech</a>
   <a href="https://timeline.osintech.dev/">Timeline</a>
