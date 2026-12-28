@@ -43,6 +43,7 @@ if (location.origin === 'https://osintech.dev') {
   <a href="https://browsers.osintech.dev/">Browsers</a>
   <a href="https://ats.osintech.dev/">ATS</a>
   <a href="https://fbclid.osintech.dev/">FBCLID</a>
+  <a href="https://pencils.osintech.dev/ru.html">PencilTests</a>
 </div>
 <div id="os-workbench" data-tone="Dark"><div class="inner">
 <header class="os-head"><a class="os-brand" href="./">OSINTech / English</a><a href="./#history">Хронология (EN) ↗</a><a class="os-coffee" href="https://buymeacoffee.com/osintech" target="_blank" rel="noopener noreferrer"><img src="assets/buy-me-a-coffee.svg" width="200" height="48" alt="Buy Me a Coffee"></a></header>

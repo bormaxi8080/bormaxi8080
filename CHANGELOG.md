@@ -3,6 +3,10 @@
 A chronological archive of selected projects, research activities, experiments, tools, and technical work featured in the [OSINTech GitHub profile](README.md). Historical entries retain their original dates; later status updates distinguish current scope, availability, and maturity from earlier concepts.
 
 
+## Portfolio site 1.3.2 — 2026-12-28
+
+- Link both language editions of PencilTests from the navigation and live projects.
+
 ## Portfolio site 1.3.1 — 2026-12-21
 
 - Add the local OSINTech Yellow badge to both portfolio languages and profile READMEs. Verify the generated pages in CI.

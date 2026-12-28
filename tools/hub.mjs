@@ -8,6 +8,7 @@ const sites=[
  ['ufo','dow-ufo-archive','UFO / UAP Archive','Browse declassified files and trace each record to its source.','Рассекреченные документы с переходом к первоисточникам.','M3 6h26v15H3zM7 2h18M12 11h8'],
  ['browsers','browsers-antidetect','Browser Catalog','Compare browsers, privacy features and automation tools.','Сравнение браузеров, средств приватности и автоматизации.','M2 3h28v18H2zM2 9h28M6 6h1m3 0h1M8 14l3 2-3 2m7 0h6'],
  ['ats','awesome-ats','Awesome ATS','Find hiring platforms and job boards by market and access.','Каталог платформ найма и вакансий по странам и типу доступа.','M3 4h5v4H3zM3 16h5v4H3zM13 6h16M13 18h12'],
+ ['pencils','PencilTests','PencilTests','How would you test a pencil? An illustrated QA interview story.','Как протестировать карандаш? История одного задания на собеседовании QA.','M3 21l6-1L29 5l-4-4L5 16zM21 4l5 5M5 16l4 4'],
  ['fbclid','fbclid-decoder','FBCLID Decoder','Inspect Facebook click identifiers locally in your browser.','Локальный разбор идентификаторов переходов Facebook в браузере.','M9 5 2 12l7 7M23 5l7 7-7 7M19 2l-6 20']
 ]
 
@@ -16,7 +17,7 @@ export function hub(ru=false){
  const cards=sites.map(([host,repo,name,en,local,path],i)=>`
   <article class="hub-card">
    <svg width="32" height="24" viewBox="0 0 32 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="${path}"/></svg>
-   <h3><a href="https://${host}.osintech.dev/">${name} ↗</a></h3>
+   <h3><a href="https://${host}.osintech.dev/${ru&&host==='pencils'?'ru.html':''}">${name} ↗</a></h3>
    <p>${t(en,local)}</p>
    <a class="source" aria-label="GitHub · ${name}" href="https://github.com/bormaxi8080/${repo}">GitHub ↗</a>
   </article>`).join('')
